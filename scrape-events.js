@@ -28,27 +28,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/1984/"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Nina Davies & 2girls1comp:The Inexorable Non-Player Character",
-    "start_time": "2026-09-05T13:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/nina-davies-2girls1comp-inexorable-non-player-character"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Nina Davies & 2girls1comp:The Inexorable Non-Player Character",
-    "start_time": "2026-09-06T10:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/nina-davies-2girls1comp-inexorable-non-player-character"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Nina Davies & 2girls1comp:The Inexorable Non-Player Character",
-    "start_time": "2026-09-06T12:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/nina-davies-2girls1comp-inexorable-non-player-character"
-  },
-  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Sandyrella",
@@ -90,6 +69,48 @@ window.SCRAPED_EVENTS = [
     "title": "Sandyrella",
     "start_time": "2026-09-19T19:00:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/sandyrella/"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Paneelikeskustelu tanssitaiteen tulevaisuudesta",
+    "start_time": "2026-09-30T13:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/paneelikeskustelu-tanssitaiteen-tulevaisuudesta"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Elina Pirinen:Ghosts of Rosegarden",
+    "start_time": "2026-10-06T16:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/ghosts-rosegarden"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Elina Pirinen:Ghosts of Rosegarden",
+    "start_time": "2026-10-08T16:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/ghosts-rosegarden"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Paneelikeskustelu:tanssin esitystalojen ja vapaan kentän yhteistyö",
+    "start_time": "2026-10-09T12:30:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/paneelikeskustelu-tanssin-esitystalojen-ja-vapaan-kentan-yhteistyo"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Elina Pirinen:Ghosts of Rosegarden",
+    "start_time": "2026-10-09T16:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/ghosts-rosegarden"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Elina Pirinen:Ghosts of Rosegarden",
+    "start_time": "2026-10-10T12:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/ghosts-rosegarden"
   },
   {
     "venue": "viirus",
@@ -148,11 +169,25 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/collage/"
   },
   {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Tanssimista vai näyttelemistä?",
+    "start_time": "2026-10-24T07:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/tanssimista-vai-nayttelemista"
+  },
+  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Collage",
     "start_time": "2026-10-24T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/collage/"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Keskustelua viestinnästä ja taiteesta",
+    "start_time": "2026-10-26T10:45:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/keskustelua-viestinnasta-ja-taiteesta"
   },
   {
     "venue": "viirus",
@@ -162,11 +197,25 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/writing-of-disaster/"
   },
   {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Zodiak Laboratory:Lintu Lover & Edet Cane",
+    "start_time": "2026-10-29T15:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/zodiak-laboratory-lintu-lover-edet-cane"
+  },
+  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Collage",
     "start_time": "2026-10-29T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/collage/"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Zodiak Laboratory:Lintu Lover & Edet Cane",
+    "start_time": "2026-10-30T15:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/zodiak-laboratory-lintu-lover-edet-cane"
   },
   {
     "venue": "viirus",
@@ -367,30 +416,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/dramatik-pa-mandag/"
   },
   {
-    "venue": "stoa",
-    "venue_label": "Stoa",
-    "title": "Ohjatut päivätanssit Stoan aulassa",
-    "start_time": "2026-12-01T00:00:00+02:00",
-    "end_time": "2026-12-01T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/FE9CD095E270BA80C9B1D3E73340A72D/ohjatut-p-iv-tanssit-stoan-aulassa"
-  },
-  {
-    "venue": "stoa",
-    "venue_label": "Stoa",
-    "title": "Tanssiteatteri Tsuumi & kulttuurikomppania Eloa: Arvo",
-    "start_time": "2026-12-01T00:00:00+02:00",
-    "end_time": "2026-12-01T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/474C4F106B0FC0516C457121C75CC736/tanssiteatteri-tsuumi-kulttuurikomppania-eloa-arvo"
-  },
-  {
-    "venue": "caisa",
-    "venue_label": "Caisa",
-    "title": "Taidetta taaperoille",
-    "start_time": "2026-12-01T00:00:00+02:00",
-    "end_time": "2026-12-01T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/2817B28E0FBBF028E2516F628F052A6B/taidetta-taaperoille"
-  },
-  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "Kaksitoista lahjaa Joulupukille",
@@ -412,46 +437,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/seniorisoppa-joulukonsertti/"
   },
   {
-    "venue": "tekstintalo",
-    "venue_label": "Tekstin Talo",
-    "title": "Vihreä kasvu ja irtikytkentä",
-    "start_time": "2026-12-01T17:30:00+02:00",
-    "url": "https://www.tekstintalo.fi/tapahtumat/vihrea-kasvu-ja-irtikytkenta"
-  },
-  {
-    "venue": "kiasma",
-    "venue_label": "Kiasma",
-    "title": "Kauri Sorvari: Forevermore",
-    "start_time": "2026-12-01T18:00:00+02:00",
-    "url": "https://kiasma.fi/esitykset/kauri-sorvari-forevermore/"
-  },
-  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Collage",
     "start_time": "2026-12-01T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/collage/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-01T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
-    "start_time": "2026-12-01T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Starman",
-    "start_time": "2026-12-01T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/starman"
   },
   {
     "venue": "hkt",
@@ -531,13 +521,6 @@ window.SCRAPED_EVENTS = [
     "title": "Collage",
     "start_time": "2026-12-02T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/collage/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-02T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
   },
   {
     "venue": "kansallisteatteri",
@@ -627,6 +610,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/no-no-2/"
   },
   {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Zodiak Laboratory:Tuulia Soininen",
+    "start_time": "2026-12-03T15:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/zodiak-laboratory-tuulia-soininen"
+  },
+  {
     "venue": "kiasma",
     "venue_label": "Kiasma",
     "title": "Kauri Sorvari: Forevermore",
@@ -713,6 +703,13 @@ window.SCRAPED_EVENTS = [
     "start_time": "2026-12-04T00:00:00+02:00",
     "end_time": "2026-12-04T23:59:00+02:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/19EF86BED2C9441EEE12D8464610DF21/out-n-loud-hqfk-queerly-yours"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Zodiak Laboratory:Tuulia Soininen",
+    "start_time": "2026-12-04T15:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/zodiak-laboratory-tuulia-soininen"
   },
   {
     "venue": "tekstintalo",
@@ -1090,6 +1087,13 @@ window.SCRAPED_EVENTS = [
     "title": "Kotijoukot",
     "start_time": "2026-12-09T13:00:00+02:00",
     "url": "https://hkt.fi/esitykset/kotijoukot/"
+  },
+  {
+    "venue": "tekstintalo",
+    "venue_label": "Tekstin Talo",
+    "title": "Valoa pimeyteen! Sandra Hagmanin eduskuntavaalien kampanjastartti",
+    "start_time": "2026-12-09T17:00:00+02:00",
+    "url": "https://www.tekstintalo.fi/tapahtumat/sandra-hagmanin-eduskuntavaalien-kampanjastartti"
   },
   {
     "venue": "espoonteatteri",
@@ -2623,6 +2627,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.tekstintalo.fi/tapahtumat/lasten-sarjakuvakurssi"
   },
   {
+    "venue": "kiasma",
+    "venue_label": "Kiasma",
+    "title": "Angela Goh: Body Loss",
+    "start_time": "2027-01-26T18:00:00+02:00",
+    "url": "https://kiasma.fi/esitykset/angela-goh-body-loss/"
+  },
+  {
     "venue": "espoonteatteri",
     "venue_label": "& Espoon Teatteri",
     "title": "Medusan huone",
@@ -3530,6 +3541,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/no-no-2/"
   },
   {
+    "venue": "kiasma",
+    "venue_label": "Kiasma",
+    "title": "Teatteri Venus: Ploro – kärsimyksen esityksiä",
+    "start_time": "2027-02-13T00:00:00+02:00",
+    "url": "https://kiasma.fi/esitykset/teatteri-venus-ploro-karsimyksen-esityksia/"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Taru hohtavasta helmestä",
@@ -3656,6 +3674,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://teatteritakomo.fi/ohjelmisto/etelapohjalaisia-lahdenmaki-viitasaari/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-02-15T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Viidakon villit naiset",
@@ -3669,6 +3694,13 @@ window.SCRAPED_EVENTS = [
     "start_time": "2027-02-16T00:00:00+02:00",
     "end_time": "2027-02-16T23:59:00+02:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/C2F610943F10B765BAE708B542B9C1D5/taidetta-taaperoille"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-02-16T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "hkt",
@@ -3704,6 +3736,13 @@ window.SCRAPED_EVENTS = [
     "title": "Nauravan kulkurin tarina",
     "start_time": "2027-02-17T13:00:00+02:00",
     "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-02-17T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "kansallisteatteri",
@@ -3754,6 +3793,20 @@ window.SCRAPED_EVENTS = [
     "title": "Eteläpohjalaisia",
     "start_time": "2027-02-18T19:00:00+02:00",
     "url": "https://teatteritakomo.fi/ohjelmisto/etelapohjalaisia-lahdenmaki-viitasaari/"
+  },
+  {
+    "venue": "svenska",
+    "venue_label": "Svenska Teatern",
+    "title": "Nattland",
+    "start_time": "2027-02-18T19:00:00+02:00",
+    "url": "https://svenskateatern.fi/fi/ohjelmisto/nattland/"
+  },
+  {
+    "venue": "svenska",
+    "venue_label": "Svenska Teatern",
+    "title": "Balladeja ja hävyttömyyksiä",
+    "start_time": "2027-02-18T19:00:00+02:00",
+    "url": "https://svenskateatern.fi/fi/ohjelmisto/balladeja-ja-havyttomyyksia/"
   },
   {
     "venue": "hkt",
@@ -3868,6 +3921,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-02-20T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "Nauravan kulkurin tarina",
@@ -3924,6 +3984,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/julia/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-02-23T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "Terapian tarpeessa, tottakai!",
@@ -3943,6 +4010,13 @@ window.SCRAPED_EVENTS = [
     "title": "Rósa &#038; Björk",
     "start_time": "2027-02-23T18:30:00+02:00",
     "url": "https://hkt.fi/esitykset/rosa-bjork/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-02-24T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "ryhmateatteri",
@@ -4050,6 +4124,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/julia/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-02-26T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "PALKINTOPUHETTA",
@@ -4127,6 +4208,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-02-27T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Jukka Lindström ‒ Vallaton tasavalta",
@@ -4198,6 +4286,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/9FE188B1D8CE8E4AB7A1BACE307E5C9B/taidetta-taaperoille"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-03-02T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "PALKINTOPUHETTA",
@@ -4233,11 +4328,26 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/elolliset/"
   },
   {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Dash Che | Patriotic Body: Training – Ensi-ilta",
+    "start_time": "2027-03-03T00:00:00+02:00",
+    "end_time": "2027-03-03T23:59:00+02:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/7412E1C4376FD63736437B5BF91514DF/dash-che-patriotic-body-training-ensi-ilta"
+  },
+  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "Nauravan kulkurin tarina",
     "start_time": "2027-03-03T13:00:00+02:00",
     "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-03-03T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "ryhmateatteri",
@@ -4283,6 +4393,21 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/838FE655815FE1FC7E3EE94970F7A2BB/taidetta-taaperoille"
   },
   {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Dash Che | Patriotic Body: Training",
+    "start_time": "2027-03-04T00:00:00+02:00",
+    "end_time": "2027-03-04T23:59:00+02:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/51B7FEB95F17B2B433FB61811F71CCD8/dash-che-patriotic-body-training"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-03-04T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "alfabet",
@@ -4323,6 +4448,14 @@ window.SCRAPED_EVENTS = [
     "title": "&amp; Julia",
     "start_time": "2027-03-04T18:30:00+02:00",
     "url": "https://hkt.fi/esitykset/julia/"
+  },
+  {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Dash Che | Patriotic Body: Training",
+    "start_time": "2027-03-05T00:00:00+02:00",
+    "end_time": "2027-03-05T23:59:00+02:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/225B0E964243E5F943E24C86AC037412/dash-che-patriotic-body-training"
   },
   {
     "venue": "ryhmateatteri",
@@ -4388,6 +4521,14 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
   },
   {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Dash Che | Patriotic Body: Training",
+    "start_time": "2027-03-06T00:00:00+02:00",
+    "end_time": "2027-03-06T23:59:00+02:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/09F8E1FAFA3DD1297FDCA6E0007B8AEB/dash-che-patriotic-body-training"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Hilma af Klint – Näkymättömästä näkyväksi",
@@ -4435,6 +4576,13 @@ window.SCRAPED_EVENTS = [
     "title": "alfabet",
     "start_time": "2027-03-06T14:00:00+02:00",
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-03-06T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "ryhmateatteri",
@@ -4656,6 +4804,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/6B2D5670968024C238724E8BA93F22D9/taidetta-taaperoille"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-03-11T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "PALKINTOPUHETTA",
@@ -4705,11 +4860,25 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/vinterkvallar-11-3/"
   },
   {
+    "venue": "kiasma",
+    "venue_label": "Kiasma",
+    "title": "Performanssitapahtuma: Kuolema ja intohimo",
+    "start_time": "2027-03-12T00:00:00+02:00",
+    "url": "https://kiasma.fi/esitykset/performanssitapahtuma-kuolema-ja-intohimo/"
+  },
+  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "PALKINTOPUHETTA",
     "start_time": "2027-03-12T14:00:00+02:00",
     "url": "https://www.ryhmateatteri.fi/ohjelma/palkintopuhetta/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-03-12T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "kansallisteatteri",
@@ -4817,6 +4986,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/palkintopuhetta/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-03-13T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "alfabet",
@@ -4916,6 +5092,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/kimberly-kimalaisen-lento"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-03-16T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "PALKINTOPUHETTA",
@@ -4949,6 +5132,13 @@ window.SCRAPED_EVENTS = [
     "title": "Kimberly-kimalaisen lento",
     "start_time": "2027-03-17T18:00:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/kimberly-kimalaisen-lento"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-03-17T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "ryhmateatteri",
@@ -5183,6 +5373,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-03-20T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "PALKINTOPUHETTA",
@@ -5246,6 +5443,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/diptyk/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-03-22T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "LIVETS SUMMA",
@@ -5259,6 +5463,13 @@ window.SCRAPED_EVENTS = [
     "start_time": "2027-03-23T00:00:00+02:00",
     "end_time": "2027-03-23T23:59:00+02:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/C11BA01D7CF9B17EF4863FCC95F42672/taidetta-taaperoille"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-03-23T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "takomo",
@@ -5280,6 +5491,13 @@ window.SCRAPED_EVENTS = [
     "title": "Diptyk",
     "start_time": "2027-03-24T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/diptyk/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-03-24T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "takomo",
@@ -5551,6 +5769,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/palkintopuhetta/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-04-03T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "alfabet",
@@ -5591,6 +5816,13 @@ window.SCRAPED_EVENTS = [
     "title": "Club act!one",
     "start_time": "2027-04-03T21:00:00+03:00",
     "url": "https://hkt.fi/esitykset/club-actone/"
+  },
+  {
+    "venue": "kiasma",
+    "venue_label": "Kiasma",
+    "title": "Jefta van Dinther: Unearth",
+    "start_time": "2027-04-04T12:00:00+03:00",
+    "url": "https://kiasma.fi/esitykset/jefta-van-dinther-unearth/"
   },
   {
     "venue": "universum",
@@ -5662,6 +5894,13 @@ window.SCRAPED_EVENTS = [
     "title": "Kimberly-kimalaisen lento",
     "start_time": "2027-04-06T18:00:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/kimberly-kimalaisen-lento"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-04-06T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "ryhmateatteri",
@@ -5749,6 +5988,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/diptyk/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-04-08T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "alfabet",
@@ -5810,6 +6056,13 @@ window.SCRAPED_EVENTS = [
     "title": "Diptyk",
     "start_time": "2027-04-09T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/diptyk/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-04-09T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "ryhmateatteri",
@@ -5887,6 +6140,13 @@ window.SCRAPED_EVENTS = [
     "title": "Diptyk",
     "start_time": "2027-04-10T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/diptyk/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-04-10T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "ryhmateatteri",
@@ -5981,6 +6241,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/kimberly-kimalaisen-lento"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-04-13T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Jukka Lindström ‒ Vallaton tasavalta",
@@ -6000,6 +6267,13 @@ window.SCRAPED_EVENTS = [
     "title": "Diptyk",
     "start_time": "2027-04-14T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/diptyk/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-04-14T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "ryhmateatteri",
@@ -6064,6 +6338,13 @@ window.SCRAPED_EVENTS = [
     "title": "Diptyk",
     "start_time": "2027-04-16T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/diptyk/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-04-16T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "ryhmateatteri",
@@ -6148,6 +6429,13 @@ window.SCRAPED_EVENTS = [
     "title": "PALKINTOPUHETTA",
     "start_time": "2027-04-17T14:00:00+03:00",
     "url": "https://www.ryhmateatteri.fi/ohjelma/palkintopuhetta/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-04-17T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "ryhmateatteri",
@@ -6249,6 +6537,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/diptyk/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-04-20T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "EX",
@@ -6348,6 +6643,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/9FF56AE99A15362F29CCF9BF2B2D97E4/taidetta-taaperoille"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-04-22T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "PALKINTOPUHETTA",
@@ -6374,6 +6676,13 @@ window.SCRAPED_EVENTS = [
     "title": "Diptyk",
     "start_time": "2027-04-23T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/diptyk/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-04-23T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "ryhmateatteri",
@@ -6446,6 +6755,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/palkintopuhetta/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-04-24T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "EX",
@@ -6486,6 +6802,13 @@ window.SCRAPED_EVENTS = [
     "title": "Diptyk",
     "start_time": "2027-04-26T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/diptyk/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-04-26T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "kansallisteatteri",
@@ -6529,6 +6852,13 @@ window.SCRAPED_EVENTS = [
     "title": "Diptyk",
     "start_time": "2027-04-27T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/diptyk/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-04-27T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "ryhmateatteri",
@@ -6708,6 +7038,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/377342E55EE338F9E31E783AF5B6B894/taidetta-taaperoille"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-05-04T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "EX",
@@ -6734,6 +7071,20 @@ window.SCRAPED_EVENTS = [
     "title": "Rósa &#038; Björk",
     "start_time": "2027-05-04T18:30:00+03:00",
     "url": "https://hkt.fi/esitykset/rosa-bjork/"
+  },
+  {
+    "venue": "kiasma",
+    "venue_label": "Kiasma",
+    "title": "Emmi Venna: Remain in light",
+    "start_time": "2027-05-05T18:00:00+03:00",
+    "url": "https://kiasma.fi/esitykset/emmi-venna-remain-in-light/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-05-05T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "kansallisteatteri",
@@ -6769,6 +7120,13 @@ window.SCRAPED_EVENTS = [
     "title": "Laulujoutsen",
     "start_time": "2027-05-06T19:00:00+03:00",
     "url": "https://universum.fi/events/laulujoutsen-6-5/"
+  },
+  {
+    "venue": "kiasma",
+    "venue_label": "Kiasma",
+    "title": "Emmi Venna: Remain in light",
+    "start_time": "2027-05-07T18:00:00+03:00",
+    "url": "https://kiasma.fi/esitykset/emmi-venna-remain-in-light/"
   },
   {
     "venue": "kansallisteatteri",
@@ -6820,6 +7178,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
+    "venue": "kiasma",
+    "venue_label": "Kiasma",
+    "title": "Emmi Venna: Remain in light",
+    "start_time": "2027-05-08T15:00:00+03:00",
+    "url": "https://kiasma.fi/esitykset/emmi-venna-remain-in-light/"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Taru hohtavasta helmestä",
@@ -6848,12 +7213,26 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/laulujoutsen-8-5/"
   },
   {
+    "venue": "kiasma",
+    "venue_label": "Kiasma",
+    "title": "Emmi Venna: Remain in light",
+    "start_time": "2027-05-09T15:00:00+03:00",
+    "url": "https://kiasma.fi/esitykset/emmi-venna-remain-in-light/"
+  },
+  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Taidetta taaperoille",
     "start_time": "2027-05-11T00:00:00+03:00",
     "end_time": "2027-05-11T23:59:00+03:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/4F4FE6E31CBE6E40F76EC78898C5E71B/taidetta-taaperoille"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-05-11T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "kansallisteatteri",
@@ -6875,6 +7254,13 @@ window.SCRAPED_EVENTS = [
     "title": "Seitsemän veljestä",
     "start_time": "2027-05-11T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-05-12T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "takomo",
@@ -6920,6 +7306,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/33B69CE7133DFF0CA60A621114DB5D1B/taidetta-taaperoille"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-05-13T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "Puhutaan Richardista",
@@ -6955,6 +7348,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://svenskateatern.fi/fi/ohjelmisto/balladeja-ja-havyttomyyksia/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-05-14T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Itku ja kusi – The madwoman in the attic",
@@ -6974,6 +7374,13 @@ window.SCRAPED_EVENTS = [
     "title": "Soili 16.5 klo 19",
     "start_time": "2027-05-16T19:00:00+03:00",
     "url": "https://universum.fi/events/soili-16-5-klo-19/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-05-17T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "takomo",
@@ -6996,6 +7403,13 @@ window.SCRAPED_EVENTS = [
     "start_time": "2027-05-18T00:00:00+03:00",
     "end_time": "2027-05-18T23:59:00+03:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/3308EB959CB77F88DBFE445A1D40C4C3/taidetta-taaperoille"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-05-18T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "takomo",
@@ -7045,6 +7459,13 @@ window.SCRAPED_EVENTS = [
     "title": "Puhutaan Richardista",
     "start_time": "2027-05-19T14:00:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/puhutaan-richardista"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Kiltit tytöt",
+    "start_time": "2027-05-19T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/kiltit-tytot"
   },
   {
     "venue": "takomo",
