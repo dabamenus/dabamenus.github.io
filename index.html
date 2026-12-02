@@ -2204,12 +2204,14 @@
         return `${m}:${s}`;
       }
 
+      let scrubbing = false;
+
       function updateTime() {
         tCur.textContent = fmt(audio.currentTime || 0);
         const d = audio.duration || 0;
         if (d > 0) {
           tDur.textContent = fmt(d);
-          seek.value = ((audio.currentTime / d) * 100) || 0;
+          if (!scrubbing) seek.value = ((audio.currentTime / d) * 100) || 0;
         }
       }
 
@@ -2221,10 +2223,21 @@
       btnToggle.addEventListener('click', () => {
         if (audio.paused) audio.play(); else audio.pause();
       });
+      // While dragging, only update the displayed time — don't re-seek on
+      // every tick (repeated mid-drag seeks on a compressed stream cause
+      // the audio to stutter/cut out). Commit the actual seek once, on release.
+      seek.addEventListener('pointerdown', () => { scrubbing = true; });
       seek.addEventListener('input', () => {
         const d = audio.duration || 0;
-        if (d > 0) audio.currentTime = (parseFloat(seek.value) / 100) * d;
+        if (d > 0) tCur.textContent = fmt((parseFloat(seek.value) / 100) * d);
       });
+      function commitSeek() {
+        const d = audio.duration || 0;
+        if (d > 0) audio.currentTime = (parseFloat(seek.value) / 100) * d;
+        scrubbing = false;
+      }
+      seek.addEventListener('change', commitSeek);
+      seek.addEventListener('pointerup', commitSeek);
       vol.addEventListener('input', () => {
         audio.volume = parseFloat(vol.value);
         audio.muted = (audio.volume === 0);
@@ -2265,12 +2278,14 @@
         return `${m}:${s}`;
       }
 
+      let scrubbing = false;
+
       function updateTime() {
         tCur.textContent = fmt(audio.currentTime || 0);
         const d = audio.duration || 0;
         if (d > 0) {
           tDur.textContent = fmt(d);
-          seek.value = ((audio.currentTime / d) * 100) || 0;
+          if (!scrubbing) seek.value = ((audio.currentTime / d) * 100) || 0;
         }
       }
 
@@ -2282,10 +2297,18 @@
       btnToggle.addEventListener('click', () => {
         if (audio.paused) audio.play(); else audio.pause();
       });
+      seek.addEventListener('pointerdown', () => { scrubbing = true; });
       seek.addEventListener('input', () => {
         const d = audio.duration || 0;
-        if (d > 0) audio.currentTime = (parseFloat(seek.value) / 100) * d;
+        if (d > 0) tCur.textContent = fmt((parseFloat(seek.value) / 100) * d);
       });
+      function commitSeek() {
+        const d = audio.duration || 0;
+        if (d > 0) audio.currentTime = (parseFloat(seek.value) / 100) * d;
+        scrubbing = false;
+      }
+      seek.addEventListener('change', commitSeek);
+      seek.addEventListener('pointerup', commitSeek);
       vol.addEventListener('input', () => {
         audio.volume = parseFloat(vol.value);
         audio.muted = (audio.volume === 0);
