@@ -423,13 +423,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/collage/"
   },
   {
-    "venue": "qteatteri",
-    "venue_label": "Q-Teatteri",
-    "title": "Suliko",
-    "start_time": "2026-12-01T18:30:00+02:00",
-    "url": "https://q-teatteri.fi/esitykset/suliko"
-  },
-  {
     "venue": "svenska",
     "venue_label": "Svenska Teatern",
     "title": "Topelius och teatern",
@@ -453,25 +446,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/41E4F53E864DB287848D8BB492E873F7/taidetauko-ty-pajat"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kaksitoista lahjaa Joulupukille",
-    "start_time": "2026-12-02T10:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Toinen tasavalta",
     "start_time": "2026-12-02T12:00:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Esteetön kulissikierros",
-    "start_time": "2026-12-02T16:30:00+02:00",
-    "url": ""
   },
   {
     "venue": "viirus",
@@ -488,46 +467,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/viides-askel"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-02T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "När Baba faller i poolen är kl. 23.47",
-    "start_time": "2026-12-02T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nar-baba-faller-i-poolen-ar-kl-23-47/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kurtturuusut",
-    "start_time": "2026-12-02T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kurtturuusut/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-02T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Kettutytön paluu",
     "start_time": "2026-12-02T19:00:00+02:00",
     "url": "https://universum.fi/events/kettutyton-paluu-2-12/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Taiteilijatapaaminen: kuulumisen tunne – Finding Belonging",
-    "start_time": "2026-12-02T20:00:00+02:00",
-    "url": ""
   },
   {
     "venue": "stoa",
@@ -554,20 +498,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/8EC343EB8E69786A30AE4A7043E05092/taidetta-taaperoille"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kaksitoista lahjaa Joulupukille",
-    "start_time": "2026-12-03T10:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2026-12-03T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
-  },
-  {
     "venue": "zodiak",
     "venue_label": "Zodiak",
     "title": "Zodiak Laboratory:Tuulia Soininen",
@@ -582,13 +512,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://kiasma.fi/esitykset/kauri-sorvari-forevermore/"
   },
   {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-03T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Mirdja",
@@ -601,34 +524,6 @@ window.SCRAPED_EVENTS = [
     "title": "Taru hohtavasta helmestä",
     "start_time": "2026-12-03T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2026-12-03T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-03T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "De obehöriga",
-    "start_time": "2026-12-03T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/de-obehoriga/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-03T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "stoa",
@@ -684,20 +579,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/collage/"
   },
   {
-    "venue": "qteatteri",
-    "venue_label": "Q-Teatteri",
-    "title": "Suliko",
-    "start_time": "2026-12-04T18:30:00+02:00",
-    "url": "https://q-teatteri.fi/esitykset/suliko"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-04T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Lady T",
@@ -717,20 +598,6 @@ window.SCRAPED_EVENTS = [
     "title": "Toinen tasavalta",
     "start_time": "2026-12-04T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-04T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2026-12-04T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
   },
   {
     "venue": "takomo",
@@ -761,20 +628,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://svenskateatern.fi/fi/ohjelmisto/tommy-korberg-unplugged/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-04T19:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2026-12-04T19:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
-  },
-  {
     "venue": "stoa",
     "venue_label": "Stoa",
     "title": "Ballet Finland: KEHÄ",
@@ -789,13 +642,6 @@ window.SCRAPED_EVENTS = [
     "start_time": "2026-12-05T00:00:00+02:00",
     "end_time": "2026-12-05T23:59:00+02:00",
     "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/1FB4A0F24E2B543A7E832C7C7FD1FD81/tanssiteatteri-tsuumi-kulttuurikomppania-eloa-arvo"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-05T12:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
   },
   {
     "venue": "kansallisteatteri",
@@ -819,34 +665,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/lopetus"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "När Baba faller i poolen är kl. 23.47",
-    "start_time": "2026-12-05T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/nar-baba-faller-i-poolen-ar-kl-23-47/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2026-12-05T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-05T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2026-12-05T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
     "venue": "tekstintalo",
     "venue_label": "Tekstin Talo",
     "title": "Tekstin talon kirjamarkkinat 2026",
@@ -854,25 +672,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.tekstintalo.fi/tapahtumat/tekstin-talon-kirjamarkkinat-2026-0512"
   },
   {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-05T14:00:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
-  },
-  {
     "venue": "kiasma",
     "venue_label": "Kiasma",
     "title": "Kauri Sorvari: Forevermore",
     "start_time": "2026-12-05T15:00:00+02:00",
     "url": "https://kiasma.fi/esitykset/kauri-sorvari-forevermore/"
-  },
-  {
-    "venue": "qteatteri",
-    "venue_label": "Q-Teatteri",
-    "title": "Suliko",
-    "start_time": "2026-12-05T18:30:00+02:00",
-    "url": "https://q-teatteri.fi/esitykset/suliko"
   },
   {
     "venue": "kansallisteatteri",
@@ -889,39 +693,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-05T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2026-12-05T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2026-12-05T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
     "venue": "svenska",
     "venue_label": "Svenska Teatern",
     "title": "Perhelauantai 5.12. – avoimet ovet!",
     "start_time": "2026-12-05T19:00:00+02:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/perhelauantai/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2026-12-05T19:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
   },
   {
     "venue": "caisa",
@@ -939,25 +715,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/kirjailijat-lavalla"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-07T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Kettutytön paluu",
     "start_time": "2026-12-07T19:00:00+02:00",
     "url": "https://universum.fi/events/kettutyton-paluu-7-12/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2026-12-07T19:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
   },
   {
     "venue": "stoa",
@@ -974,27 +736,6 @@ window.SCRAPED_EVENTS = [
     "start_time": "2026-12-08T00:00:00+02:00",
     "end_time": "2026-12-08T23:59:00+02:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/0F0674610BC895B6B288CBABA6627C47/taidetta-taaperoille"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kaksitoista lahjaa Joulupukille",
-    "start_time": "2026-12-08T10:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/"
-  },
-  {
-    "venue": "qteatteri",
-    "venue_label": "Q-Teatteri",
-    "title": "Suliko",
-    "start_time": "2026-12-08T18:30:00+02:00",
-    "url": "https://q-teatteri.fi/esitykset/suliko"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-08T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
   },
   {
     "venue": "kansallisteatteri",
@@ -1018,34 +759,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-08T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "När Baba faller i poolen är kl. 23.47",
-    "start_time": "2026-12-08T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nar-baba-faller-i-poolen-ar-kl-23-47/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kurtturuusut",
-    "start_time": "2026-12-08T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kurtturuusut/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-08T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "stoa",
     "venue_label": "Stoa",
     "title": "Ballet Finland: KEHÄ",
@@ -1054,39 +767,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/46257DE003E25E252501D49FFFA717CD/ballet-finland-keh"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kaksitoista lahjaa Joulupukille",
-    "start_time": "2026-12-09T10:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-09T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
     "venue": "tekstintalo",
     "venue_label": "Tekstin Talo",
     "title": "Valoa pimeyteen! Sandra Hagmanin eduskuntavaalien kampanjastartti",
     "start_time": "2026-12-09T17:00:00+02:00",
     "url": "https://www.tekstintalo.fi/tapahtumat/sandra-hagmanin-eduskuntavaalien-kampanjastartti"
-  },
-  {
-    "venue": "qteatteri",
-    "venue_label": "Q-Teatteri",
-    "title": "Suliko",
-    "start_time": "2026-12-09T18:30:00+02:00",
-    "url": "https://q-teatteri.fi/esitykset/suliko"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-09T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
   },
   {
     "venue": "kansallisteatteri",
@@ -1108,27 +793,6 @@ window.SCRAPED_EVENTS = [
     "title": "Viides askel",
     "start_time": "2026-12-09T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/viides-askel"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-09T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kurtturuusut",
-    "start_time": "2026-12-09T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kurtturuusut/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-09T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "takomo",
@@ -1177,32 +841,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/FBBC6804A0D3FE560FC2AE26EB4C27F8/amanda-lydia-traces-of-your-skin-ensi-ilta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kaksitoista lahjaa Joulupukille",
-    "start_time": "2026-12-10T10:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Taru hohtavasta helmestä",
     "start_time": "2026-12-10T12:00:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-10T12:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2026-12-10T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
   },
   {
     "venue": "tekstintalo",
@@ -1212,53 +855,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.tekstintalo.fi/tapahtumat/yhteisollinen-kirjoitushetki-1012"
   },
   {
-    "venue": "qteatteri",
-    "venue_label": "Q-Teatteri",
-    "title": "Suliko",
-    "start_time": "2026-12-10T18:30:00+02:00",
-    "url": "https://q-teatteri.fi/esitykset/suliko"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-10T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Lapin Faarao",
     "start_time": "2026-12-10T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/lapin-faarao"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2026-12-10T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-10T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "De obehöriga",
-    "start_time": "2026-12-10T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/de-obehoriga/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-10T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "universum",
@@ -1306,13 +907,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/heavenly-father/"
   },
   {
-    "venue": "qteatteri",
-    "venue_label": "Q-Teatteri",
-    "title": "Suliko",
-    "start_time": "2026-12-11T18:30:00+02:00",
-    "url": "https://q-teatteri.fi/esitykset/suliko"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Lopetus",
@@ -1325,41 +919,6 @@ window.SCRAPED_EVENTS = [
     "title": "Viidakon villit naiset",
     "start_time": "2026-12-11T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-11T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2026-12-11T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "De obehöriga",
-    "start_time": "2026-12-11T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/de-obehoriga/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-11T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Christoffer Strandberg – Kansanmies",
-    "start_time": "2026-12-11T19:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/christoffer-strandberg-kansanmies/"
   },
   {
     "venue": "stoa",
@@ -1393,13 +952,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.tekstintalo.fi/tapahtumat/olen-x-verkkokurssitus-12-9-12-12-2026-copy4"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-12T12:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Toinen tasavalta",
@@ -1414,34 +966,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/lady-t-0"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-12T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2026-12-12T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2026-12-12T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-12T14:00:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Taru hohtavasta helmestä",
@@ -1454,41 +978,6 @@ window.SCRAPED_EVENTS = [
     "title": "Mirdja",
     "start_time": "2026-12-12T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "När Baba faller i poolen är kl. 23.47",
-    "start_time": "2026-12-12T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nar-baba-faller-i-poolen-ar-kl-23-47/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-12T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2026-12-12T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2026-12-12T19:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2026-12-12T19:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
   },
   {
     "venue": "takomo",
@@ -1512,27 +1001,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/heavenly-father/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-14T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kurtturuusut",
-    "start_time": "2026-12-14T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kurtturuusut/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-14T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "stoa",
     "venue_label": "Stoa",
     "title": "Kekäläinen & Company: Hysteria Mundi – Improvisations on Global Politics",
@@ -1549,20 +1017,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/A3D9E34C95734796AFE80E61AAB98B16/taidetta-taaperoille"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kaksitoista lahjaa Joulupukille",
-    "start_time": "2026-12-15T10:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-15T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Taru hohtavasta helmestä",
@@ -1575,34 +1029,6 @@ window.SCRAPED_EVENTS = [
     "title": "Mirdja",
     "start_time": "2026-12-15T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-15T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-15T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2026-12-15T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2026-12-15T19:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
   },
   {
     "venue": "stoa",
@@ -1621,32 +1047,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/402CD109843364B85EB811BBADA7E510/amanda-lydia-traces-of-your-skin"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kaksitoista lahjaa Joulupukille",
-    "start_time": "2026-12-16T10:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Keskiviikon kulissikierros",
-    "start_time": "2026-12-16T16:30:00+02:00",
-    "url": ""
-  },
-  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Heavenly Father",
     "start_time": "2026-12-16T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/heavenly-father/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-16T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
   },
   {
     "venue": "kansallisteatteri",
@@ -1663,34 +1068,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/lady-t-0"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-16T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "När Baba faller i poolen är kl. 23.47",
-    "start_time": "2026-12-16T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nar-baba-faller-i-poolen-ar-kl-23-47/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-16T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2026-12-16T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "Joanna Haartti: Kaksoisolento",
@@ -1703,13 +1080,6 @@ window.SCRAPED_EVENTS = [
     "title": "Blaue Frau palkkaa",
     "start_time": "2026-12-16T19:00:00+02:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/blaue-frau-palkkaa/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2026-12-16T19:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
   },
   {
     "venue": "caisa",
@@ -1728,27 +1098,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/76C7BC592B7FB49BB9824EBF2BF116F4/amanda-lydia-traces-of-your-skin"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kaksitoista lahjaa Joulupukille",
-    "start_time": "2026-12-17T10:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-17T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-17T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Viidakon villit naiset",
@@ -1761,20 +1110,6 @@ window.SCRAPED_EVENTS = [
     "title": "Mirdja",
     "start_time": "2026-12-17T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2026-12-17T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-17T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "universum",
@@ -1813,27 +1148,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2026-12-18T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "De obehöriga",
-    "start_time": "2026-12-18T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/de-obehoriga/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-18T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "stoa",
     "venue_label": "Stoa",
     "title": "Kekäläinen & Company: Hysteria Mundi – Improvisations on Global Politics",
@@ -1848,13 +1162,6 @@ window.SCRAPED_EVENTS = [
     "start_time": "2026-12-19T00:00:00+02:00",
     "end_time": "2026-12-19T23:59:00+02:00",
     "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/678E25DCFBC47EB0EB11008DB9EFECE2/tanssiklubi-master-joulun-tanssikonsertti"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kaksitoista lahjaa Joulupukille",
-    "start_time": "2026-12-19T10:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/"
   },
   {
     "venue": "takomo",
@@ -1878,27 +1185,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "De obehöriga",
-    "start_time": "2026-12-19T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/de-obehoriga/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-19T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-19T14:00:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
-  },
-  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "PÄHKINÄNSÄRKIJÄN JOULU – juhla, jota et tiennyt kaipaavasi",
@@ -1918,27 +1204,6 @@ window.SCRAPED_EVENTS = [
     "title": "Viidakon villit naiset",
     "start_time": "2026-12-19T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-19T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2026-12-19T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-19T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "svenska",
@@ -1963,76 +1228,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/C000806AF4C024F4D067D2BCF35D49C2/taidetta-taaperoille"
   },
   {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-28T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2026-12-28T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2026-12-28T19:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-29T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2026-12-29T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2026-12-29T19:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-30T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2026-12-30T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-30T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-31T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Mirdja",
@@ -2045,13 +1240,6 @@ window.SCRAPED_EVENTS = [
     "title": "Taru hohtavasta helmestä",
     "start_time": "2027-01-02T13:00:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-01-02T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
   },
   {
     "venue": "kansallisteatteri",
@@ -2068,25 +1256,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-01-02T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Taru hohtavasta helmestä",
     "start_time": "2027-01-04T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-01-04T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "kansallisteatteri",
@@ -2101,13 +1275,6 @@ window.SCRAPED_EVENTS = [
     "title": "Viidakon villit naiset",
     "start_time": "2027-01-05T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-01-07T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "kansallisteatteri",
@@ -2124,13 +1291,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-01-08T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Mirdja",
@@ -2145,25 +1305,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-01-09T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Viidakon villit naiset",
     "start_time": "2027-01-09T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-01-09T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
   },
   {
     "venue": "universum",
@@ -2195,25 +1341,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.tekstintalo.fi/tapahtumat/kasikirjoituspiiri-sarjakuvaa-tekevalle-arkikurssi-kevat2027"
   },
   {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Tavallisuuden aave",
-    "start_time": "2027-01-12T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/tavallisuuden-aave/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Mirdja",
     "start_time": "2027-01-12T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-01-12T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
   },
   {
     "venue": "universum",
@@ -2223,32 +1355,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/kettutyton-paluu-12-1/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kahvilla kirjailijan kanssa",
-    "start_time": "2027-01-13T16:30:00+02:00",
-    "url": ""
-  },
-  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Heavenly Father",
     "start_time": "2027-01-13T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/heavenly-father/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Medusan huone",
-    "start_time": "2027-01-13T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/medusan-huone/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-01-13T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "caisa",
@@ -2257,20 +1368,6 @@ window.SCRAPED_EVENTS = [
     "start_time": "2027-01-14T00:00:00+02:00",
     "end_time": "2027-01-14T23:59:00+02:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/DCBE0EFBFB05FC299E338AF9822F468D/taidetta-taaperoille"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Järjen hedelmät",
-    "start_time": "2027-01-14T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/jarjen-hedelmat/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-01-14T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
   },
   {
     "venue": "caisa",
@@ -2288,13 +1385,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/heavenly-father/"
   },
   {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Tavallisuuden aave",
-    "start_time": "2027-01-15T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/tavallisuuden-aave/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Kärpäset",
@@ -2307,20 +1397,6 @@ window.SCRAPED_EVENTS = [
     "title": "Mirdja",
     "start_time": "2027-01-15T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-01-15T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Tavallisuuden aave",
-    "start_time": "2027-01-16T13:00:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/tavallisuuden-aave/"
   },
   {
     "venue": "kansallisteatteri",
@@ -2337,32 +1413,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/lady-t-0"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-01-16T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-01-16T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Heavenly Father",
     "start_time": "2027-01-16T14:00:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/heavenly-father/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-01-16T17:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
   },
   {
     "venue": "kansallisteatteri",
@@ -2379,39 +1434,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-01-16T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Kettutytön paluu",
     "start_time": "2027-01-16T19:00:00+02:00",
     "url": "https://universum.fi/events/kettutyton-paluu-14-12/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-01-16T21:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-01-17T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-01-17T17:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
   },
   {
     "venue": "kansallisteatteri",
@@ -2429,39 +1456,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/2C52B8CCE9554CA27A6FAB52ED2C4582/taidetta-taaperoille"
   },
   {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Järjen hedelmät",
-    "start_time": "2027-01-19T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/jarjen-hedelmat/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-01-19T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Tavallisuuden aave",
-    "start_time": "2027-01-20T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/tavallisuuden-aave/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Toinen tasavalta",
     "start_time": "2027-01-20T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-01-20T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
   },
   {
     "venue": "universum",
@@ -2479,13 +1478,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/B26522DF534D0527EAC5FC99C0A84F8C/taidetta-taaperoille"
   },
   {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Järjen hedelmät",
-    "start_time": "2027-01-21T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/jarjen-hedelmat/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Mirdja",
@@ -2498,13 +1490,6 @@ window.SCRAPED_EVENTS = [
     "title": "Kärpäset",
     "start_time": "2027-01-22T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/karpaset"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-01-22T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "svenska",
@@ -2514,25 +1499,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://svenskateatern.fi/fi/ohjelmisto/brinn/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-01-22T19:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
-  },
-  {
     "venue": "tekstintalo",
     "venue_label": "Tekstin Talo",
     "title": "Käsikirjoituspiiri sarjakuvaa tekevälle, lauantaikurssi",
     "start_time": "2027-01-23T11:00:00+02:00",
     "url": "https://www.tekstintalo.fi/tapahtumat/kasikirjoituspiiri-sarjakuvaa-tekevalle-lauantaikurssi"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Medusan huone",
-    "start_time": "2027-01-23T13:00:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/medusan-huone/"
   },
   {
     "venue": "kansallisteatteri",
@@ -2549,53 +1520,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/karpaset"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-01-23T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-01-23T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-01-23T17:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Järjen hedelmät",
-    "start_time": "2027-01-23T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/jarjen-hedelmat/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-01-23T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "svenska",
     "venue_label": "Svenska Teatern",
     "title": "Pelle Svanslös",
     "start_time": "2027-01-23T19:00:00+02:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/pelle-svanslos/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-01-23T21:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
   },
   {
     "venue": "tekstintalo",
@@ -2634,13 +1563,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://kiasma.fi/esitykset/angela-goh-body-loss/"
   },
   {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Medusan huone",
-    "start_time": "2027-01-26T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/medusan-huone/"
-  },
-  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "alfabet",
@@ -2653,27 +1575,6 @@ window.SCRAPED_EVENTS = [
     "title": "Taru hohtavasta helmestä",
     "start_time": "2027-01-26T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Terapian tarpeessa, tottakai!",
-    "start_time": "2027-01-26T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/terapian-tarpeessa-tottakai/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-01-26T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-01-26T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "universum",
@@ -2690,32 +1591,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.tekstintalo.fi/tapahtumat/mangakurssi"
   },
   {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Tavallisuuden aave",
-    "start_time": "2027-01-27T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/tavallisuuden-aave/"
-  },
-  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "alfabet",
     "start_time": "2027-01-27T18:30:00+02:00",
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-01-27T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-01-27T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "tekstintalo",
@@ -2754,13 +1634,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.tekstintalo.fi/tapahtumat/kuvituskurssi-1-ryhma"
   },
   {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Medusan huone",
-    "start_time": "2027-01-28T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/medusan-huone/"
-  },
-  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "alfabet",
@@ -2775,39 +1648,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-01-28T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-01-28T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-01-28T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "tekstintalo",
     "venue_label": "Tekstin Talo",
     "title": "Kuvituskurssi 2. ryhmä",
     "start_time": "2027-01-28T19:00:00+02:00",
     "url": "https://www.tekstintalo.fi/tapahtumat/kuvituskurssi-ryhma2"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Tavallisuuden aave",
-    "start_time": "2027-01-29T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/tavallisuuden-aave/"
   },
   {
     "venue": "kansallisteatteri",
@@ -2824,40 +1669,12 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-01-29T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-01-29T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-01-29T19:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
-  },
-  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Siim Maaten: Aapiskukko / Aabitsa kukk / ABC Book (Maunon aapinen) | Suomen ensi-ilta",
     "start_time": "2027-01-30T00:00:00+02:00",
     "end_time": "2027-01-30T23:59:00+02:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/F05C8304842484209F03B530288F3C4A/siim-maaten-aapiskukko-aabitsa-kukk-abc-book-maunon-aapinen-suomen-ensi-ilta"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Medusan huone",
-    "start_time": "2027-01-30T13:00:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/medusan-huone/"
   },
   {
     "venue": "kansallisteatteri",
@@ -2874,41 +1691,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-01-30T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-01-30T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-01-30T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-01-30T17:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Järjen hedelmät",
-    "start_time": "2027-01-30T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/jarjen-hedelmat/"
-  },
-  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "alfabet",
@@ -2923,46 +1705,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-01-30T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-01-30T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
     "venue": "svenska",
     "venue_label": "Svenska Teatern",
     "title": "Litteraturfestivalen Gränslöst 2027: ”Rajattoman naiivi ja realistinen”",
     "start_time": "2027-01-30T19:00:00+02:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/litteraturfestivalen-granslost-valitila/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-01-30T21:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-01-31T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-01-31T17:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
   },
   {
     "venue": "svenska",
@@ -2979,13 +1726,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/kettutyton-paluu-31-1/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-01T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Taidetta taaperoille",
@@ -2994,46 +1734,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/0BBC259C6CD5A10F22C8C65CA89FED91/taidetta-taaperoille"
   },
   {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Järjen hedelmät",
-    "start_time": "2027-02-02T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/jarjen-hedelmat/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Lady T",
     "start_time": "2027-02-02T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/lady-t-0"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-02-02T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-02-02T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-02T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-02-02T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "caisa",
@@ -3044,53 +1749,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/696B126056273E7071DEB41FE4AE95E5/siim-maaten-aapiskukko-aabitsa-kukk-abc-book-maunon-aapinen-suomen-ensi-ilta"
   },
   {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Tavallisuuden aave",
-    "start_time": "2027-02-03T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/tavallisuuden-aave/"
-  },
-  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "alfabet",
     "start_time": "2027-02-03T18:30:00+02:00",
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-02-03T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-02-03T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-03T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-02-03T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-02-03T19:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
   },
   {
     "venue": "caisa",
@@ -3109,46 +1772,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/1FDB4BD311B3A8B1FD9E5E9DC4DE5FE7/siim-maaten-aapiskukko-aabitsa-kukk-abc-book-maunon-aapinen-suomen-ensi-ilta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-04T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Järjen hedelmät",
-    "start_time": "2027-02-04T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/jarjen-hedelmat/"
-  },
-  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "alfabet",
     "start_time": "2027-02-04T18:30:00+02:00",
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Terapian tarpeessa, tottakai!",
-    "start_time": "2027-02-04T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/terapian-tarpeessa-tottakai/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-02-04T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2027-02-04T19:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
   },
   {
     "venue": "caisa",
@@ -3166,13 +1794,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
   },
   {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Medusan huone",
-    "start_time": "2027-02-05T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/medusan-huone/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Taru hohtavasta helmestä",
@@ -3185,27 +1806,6 @@ window.SCRAPED_EVENTS = [
     "title": "Jukka Lindström ‒ Vallaton tasavalta",
     "start_time": "2027-02-05T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Terapian tarpeessa, tottakai!",
-    "start_time": "2027-02-05T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/terapian-tarpeessa-tottakai/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-02-05T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2027-02-05T19:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
   },
   {
     "venue": "caisa",
@@ -3230,60 +1830,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-02-06T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-02-06T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-02-06T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-06T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-02-06T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Tavallisuuden aave",
-    "start_time": "2027-02-06T14:00:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/tavallisuuden-aave/"
-  },
-  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "alfabet",
     "start_time": "2027-02-06T14:00:00+02:00",
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-02-06T17:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
   },
   {
     "venue": "kansallisteatteri",
@@ -3298,20 +1849,6 @@ window.SCRAPED_EVENTS = [
     "title": "Jukka Lindström ‒ Vallaton tasavalta",
     "start_time": "2027-02-06T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-02-06T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-02-06T21:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
   },
   {
     "venue": "caisa",
@@ -3329,13 +1866,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/kettutyton-paluu-8-2/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2027-02-08T19:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
-  },
-  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Taidetta taaperoille",
@@ -3351,32 +1881,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Terapian tarpeessa, tottakai!",
-    "start_time": "2027-02-09T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/terapian-tarpeessa-tottakai/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-09T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Kettutytön paluu",
     "start_time": "2027-02-09T19:00:00+02:00",
     "url": "https://universum.fi/events/kettutyton-paluu-9-2/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2027-02-09T19:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
   },
   {
     "venue": "kansallisteatteri",
@@ -3400,40 +1909,12 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/lady-t-0"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-02-10T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-10T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-02-10T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Taidetta taaperoille",
     "start_time": "2027-02-11T00:00:00+02:00",
     "end_time": "2027-02-11T23:59:00+02:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/AD9C562B424DB1F62C1B08D3606A8C99/taidetta-taaperoille"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Doppelgänger / Doppelganger",
-    "start_time": "2027-02-11T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/doppelganger/"
   },
   {
     "venue": "ryhmateatteri",
@@ -3443,46 +1924,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-02-11T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-02-11T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-11T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-02-11T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "svenska",
     "venue_label": "Svenska Teatern",
     "title": "BRINN",
     "start_time": "2027-02-11T19:00:00+02:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/brinn/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-02-11T19:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
   },
   {
     "venue": "ryhmateatteri",
@@ -3499,13 +1945,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.tekstintalo.fi/tapahtumat/tekstifestivaali-2027"
   },
   {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Doppelgänger / Doppelganger",
-    "start_time": "2027-02-12T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/doppelganger/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Timo Tuominen: Rendez-vous avec Brel",
@@ -3518,27 +1957,6 @@ window.SCRAPED_EVENTS = [
     "title": "Jukka Lindström ‒ Vallaton tasavalta",
     "start_time": "2027-02-12T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Terapian tarpeessa, tottakai!",
-    "start_time": "2027-02-12T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/terapian-tarpeessa-tottakai/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-02-12T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2027-02-12T19:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
   },
   {
     "venue": "kiasma",
@@ -3562,27 +1980,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-02-13T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-13T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-02-13T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "Eteläpohjalaisia",
@@ -3595,20 +1992,6 @@ window.SCRAPED_EVENTS = [
     "title": "alfabet",
     "start_time": "2027-02-13T14:00:00+02:00",
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Doppelgänger / Doppelganger",
-    "start_time": "2027-02-13T15:00:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/doppelganger/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-02-13T17:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
   },
   {
     "venue": "kansallisteatteri",
@@ -3625,46 +2008,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-02-13T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-02-13T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-13T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-02-13T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "Eteläpohjalaisia",
     "start_time": "2027-02-13T19:00:00+02:00",
     "url": "https://teatteritakomo.fi/ohjelmisto/etelapohjalaisia-lahdenmaki-viitasaari/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-02-13T21:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
   },
   {
     "venue": "takomo",
@@ -3689,39 +2037,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/C2F610943F10B765BAE708B542B9C1D5/taidetta-taaperoille"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Terapian tarpeessa, tottakai!",
-    "start_time": "2027-02-16T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/terapian-tarpeessa-tottakai/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-02-16T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2027-02-16T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "Eteläpohjalaisia",
     "start_time": "2027-02-16T19:00:00+02:00",
     "url": "https://teatteritakomo.fi/ohjelmisto/etelapohjalaisia-lahdenmaki-viitasaari/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-02-17T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
   },
   {
     "venue": "kansallisteatteri",
@@ -3731,40 +2051,12 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2027-02-17T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-02-17T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Taidetta taaperoille",
     "start_time": "2027-02-18T00:00:00+02:00",
     "end_time": "2027-02-18T23:59:00+02:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/84E829A3262C79CA504B0E53CAE64D65/taidetta-taaperoille"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-02-18T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2027-02-18T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
   },
   {
     "venue": "takomo",
@@ -3788,13 +2080,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://svenskateatern.fi/fi/ohjelmisto/balladeja-ja-havyttomyyksia/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-02-18T19:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Starman",
@@ -3807,34 +2092,6 @@ window.SCRAPED_EVENTS = [
     "title": "Mirdja",
     "start_time": "2027-02-19T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Terapian tarpeessa, tottakai!",
-    "start_time": "2027-02-19T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/terapian-tarpeessa-tottakai/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-02-19T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-19T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-02-19T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "takomo",
@@ -3851,34 +2108,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-02-20T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-02-20T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-20T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-02-20T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "Eteläpohjalaisia",
@@ -3893,88 +2122,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/etsivat"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-02-20T17:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-02-20T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2027-02-20T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-02-20T21:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-02-21T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-02-21T17:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Lapin Faarao",
     "start_time": "2027-02-22T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/lapin-faarao"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2027-02-22T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-02-22T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Terapian tarpeessa, tottakai!",
-    "start_time": "2027-02-23T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/terapian-tarpeessa-tottakai/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-02-23T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-23T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
     "venue": "ryhmateatteri",
@@ -3998,34 +2150,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-02-24T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-02-24T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-24T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-02-24T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "svenska",
     "venue_label": "Svenska Teatern",
     "title": "Pelle Svanslös",
@@ -4033,53 +2157,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://svenskateatern.fi/fi/ohjelmisto/pelle-svanslos/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-02-24T19:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
-  },
-  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "PALKINTOPUHETTA",
     "start_time": "2027-02-25T18:30:00+02:00",
     "url": "https://www.ryhmateatteri.fi/ohjelma/palkintopuhetta/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Terapian tarpeessa, tottakai!",
-    "start_time": "2027-02-25T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/terapian-tarpeessa-tottakai/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-02-25T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-02-25T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-25T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-02-25T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "ryhmateatteri",
@@ -4103,27 +2185,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Terapian tarpeessa, tottakai!",
-    "start_time": "2027-02-26T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/terapian-tarpeessa-tottakai/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-02-26T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2027-02-26T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Lady T",
@@ -4138,67 +2199,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-02-27T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-02-27T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Fretti Mercury etsii onnea",
-    "start_time": "2027-02-27T17:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Jukka Lindström ‒ Vallaton tasavalta",
     "start_time": "2027-02-27T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-02-27T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-02-27T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-02-27T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-02-27T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-02-27T21:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
   },
   {
     "venue": "ryhmateatteri",
@@ -4213,13 +2218,6 @@ window.SCRAPED_EVENTS = [
     "title": "Seitsemän veljestä",
     "start_time": "2027-03-01T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2027-03-01T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
   },
   {
     "venue": "caisa",
@@ -4251,33 +2249,12 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-03-02T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2027-03-02T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Dash Che | Patriotic Body: Training – Ensi-ilta",
     "start_time": "2027-03-03T00:00:00+02:00",
     "end_time": "2027-03-03T23:59:00+02:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/7412E1C4376FD63736437B5BF91514DF/dash-che-patriotic-body-training-ensi-ilta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-03-03T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
   },
   {
     "venue": "ryhmateatteri",
@@ -4299,20 +2276,6 @@ window.SCRAPED_EVENTS = [
     "title": "Hilma af Klint – Näkymättömästä näkyväksi",
     "start_time": "2027-03-03T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-03-03T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-03-03T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
   },
   {
     "venue": "caisa",
@@ -4345,34 +2308,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-03-04T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-03-04T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-03-04T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-03-04T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Dash Che | Patriotic Body: Training",
@@ -4393,34 +2328,6 @@ window.SCRAPED_EVENTS = [
     "title": "Taru hohtavasta helmestä",
     "start_time": "2027-03-05T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-03-05T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-03-05T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-03-05T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-03-05T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "takomo",
@@ -4466,27 +2373,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-03-06T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-03-06T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-03-06T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "Puhutaan Richardista",
@@ -4522,27 +2408,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-03-06T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-03-06T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-03-06T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "svenska",
     "venue_label": "Svenska Teatern",
     "title": "Pelle Svanslös",
@@ -4555,13 +2420,6 @@ window.SCRAPED_EVENTS = [
     "title": "Vinterkvällar",
     "start_time": "2027-03-06T19:00:00+02:00",
     "url": "https://universum.fi/events/vinterkvallar-6-3/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-03-06T21:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
   },
   {
     "venue": "kansallisteatteri",
@@ -4607,20 +2465,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-03-09T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-03-09T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "Puhutaan Richardista",
@@ -4633,13 +2477,6 @@ window.SCRAPED_EVENTS = [
     "title": "Vinterkvällar",
     "start_time": "2027-03-09T19:00:00+02:00",
     "url": "https://universum.fi/events/vinterkvallar-9-3/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-03-10T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
   },
   {
     "venue": "ryhmateatteri",
@@ -4668,20 +2505,6 @@ window.SCRAPED_EVENTS = [
     "title": "EX",
     "start_time": "2027-03-10T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-03-10T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-03-10T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
   },
   {
     "venue": "takomo",
@@ -4748,20 +2571,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2027-03-11T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2027-03-11T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Vinterkvällar",
@@ -4797,34 +2606,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/nama-juhlat-jatkuvat-viela"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-03-12T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-03-12T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-03-12T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-03-12T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "Puhutaan Richardista",
@@ -4851,27 +2632,6 @@ window.SCRAPED_EVENTS = [
     "title": "EX",
     "start_time": "2027-03-13T13:00:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-03-13T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-03-13T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-03-13T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "takomo",
@@ -4907,41 +2667,6 @@ window.SCRAPED_EVENTS = [
     "title": "Viidakon villit naiset",
     "start_time": "2027-03-13T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-03-13T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-03-13T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-03-13T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-03-13T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-03-13T21:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
   },
   {
     "venue": "ryhmateatteri",
@@ -5008,13 +2733,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2027-03-16T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Kimberly-kimalaisen lento",
@@ -5043,13 +2761,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/nama-juhlat-jatkuvat-viela"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2027-03-17T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Taidetta taaperoille",
@@ -5070,34 +2781,6 @@ window.SCRAPED_EVENTS = [
     "title": "Viidakon villit naiset",
     "start_time": "2027-03-18T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-03-18T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-03-18T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-03-18T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-03-18T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "takomo",
@@ -5140,34 +2823,6 @@ window.SCRAPED_EVENTS = [
     "title": "Nämä juhlat jatkuvat vielä",
     "start_time": "2027-03-19T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/nama-juhlat-jatkuvat-viela"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-03-19T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-03-19T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-03-19T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-03-19T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "takomo",
@@ -5219,27 +2874,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-03-20T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-03-20T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-03-20T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "Puhutaan Richardista",
@@ -5273,41 +2907,6 @@ window.SCRAPED_EVENTS = [
     "title": "Mirdja",
     "start_time": "2027-03-20T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-03-20T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-03-20T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-03-20T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2027-03-20T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-03-20T21:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
   },
   {
     "venue": "viirus",
@@ -5432,13 +3031,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2027-03-30T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Kimberly-kimalaisen lento",
@@ -5474,20 +3066,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-03-31T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-03-31T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Taidetta taaperoille",
@@ -5515,13 +3093,6 @@ window.SCRAPED_EVENTS = [
     "title": "PALKINTOPUHETTA",
     "start_time": "2027-04-01T18:30:00+03:00",
     "url": "https://www.ryhmateatteri.fi/ohjelma/palkintopuhetta/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-01T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
     "venue": "ryhmateatteri",
@@ -5559,20 +3130,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-04-02T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-02T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Jukka Lindström ‒ Vallaton tasavalta",
@@ -5599,20 +3156,6 @@ window.SCRAPED_EVENTS = [
     "title": "Seitsemän veljestä",
     "start_time": "2027-04-03T13:00:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-04-03T13:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-03T13:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
     "venue": "ryhmateatteri",
@@ -5648,20 +3191,6 @@ window.SCRAPED_EVENTS = [
     "title": "Nämä juhlat jatkuvat vielä",
     "start_time": "2027-04-03T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/nama-juhlat-jatkuvat-viela"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-03T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2027-04-03T21:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
   },
   {
     "venue": "kiasma",
@@ -5756,13 +3285,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/nama-juhlat-jatkuvat-viela"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-06T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Vinterkvällar",
@@ -5789,27 +3311,6 @@ window.SCRAPED_EVENTS = [
     "title": "Mirdja",
     "start_time": "2027-04-07T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-04-07T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-04-07T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-07T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
     "venue": "caisa",
@@ -5853,27 +3354,6 @@ window.SCRAPED_EVENTS = [
     "title": "Seitsemän veljestä",
     "start_time": "2027-04-08T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-04-08T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-04-08T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-08T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
     "venue": "kansallisteatteri",
@@ -5953,13 +3433,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/nama-juhlat-jatkuvat-viela"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-10T13:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Diptyk",
@@ -5993,20 +3466,6 @@ window.SCRAPED_EVENTS = [
     "title": "Hilma af Klint – Näkymättömästä näkyväksi",
     "start_time": "2027-04-10T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "I rummet intill – eller vibratorpjäsen",
-    "start_time": "2027-04-10T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/i-rummet-intill-eller-vibratorpjasen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-10T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
     "venue": "svenska",
@@ -6066,13 +3525,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-13T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Diptyk",
@@ -6130,13 +3582,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/palkintopuhetta/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-04-15T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Diptyk",
@@ -6172,20 +3617,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-04-16T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-16T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Cb",
@@ -6212,13 +3643,6 @@ window.SCRAPED_EVENTS = [
     "title": "Mirdja",
     "start_time": "2027-04-17T13:00:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-17T13:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
     "venue": "ryhmateatteri",
@@ -6254,20 +3678,6 @@ window.SCRAPED_EVENTS = [
     "title": "EX",
     "start_time": "2027-04-17T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Ihmisiä ja kanoja",
-    "start_time": "2027-04-17T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-17T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
     "venue": "universum",
@@ -6348,13 +3758,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/lapin-faarao"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-20T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Vinterkvällar",
@@ -6367,13 +3770,6 @@ window.SCRAPED_EVENTS = [
     "title": "Laulujoutsen",
     "start_time": "2027-04-20T19:00:00+03:00",
     "url": "https://universum.fi/events/laulujoutsen-20-4/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-21T13:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
     "venue": "viirus",
@@ -6475,13 +3871,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/tabor-leiritulilla"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-23T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Laulujoutsen",
@@ -6501,13 +3890,6 @@ window.SCRAPED_EVENTS = [
     "title": "Mirdja",
     "start_time": "2027-04-24T13:00:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-24T13:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
     "venue": "viirus",
@@ -6543,13 +3925,6 @@ window.SCRAPED_EVENTS = [
     "title": "Seitsemän veljestä",
     "start_time": "2027-04-24T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-24T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
     "venue": "universum",
@@ -6621,13 +3996,6 @@ window.SCRAPED_EVENTS = [
     "title": "Ihmismetsä",
     "start_time": "2027-04-27T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/ihmismetsa"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-27T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
     "venue": "svenska",
@@ -6715,13 +4083,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-29T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Bravotoga",
@@ -6750,25 +4111,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-04-30T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Bravotoga",
     "start_time": "2027-04-30T19:00:00+03:00",
     "url": "https://universum.fi/events/bravotoga-30-4/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-05-03T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
     "venue": "universum",
@@ -6807,13 +4154,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/lapin-faarao"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-05-04T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
     "venue": "kiasma",
     "venue_label": "Kiasma",
     "title": "Emmi Venna: Remain in light",
@@ -6840,13 +4180,6 @@ window.SCRAPED_EVENTS = [
     "title": "Seitsemän veljestä",
     "start_time": "2027-05-05T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-05-05T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
     "venue": "universum",
@@ -6905,13 +4238,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-05-08T13:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
-  },
-  {
     "venue": "kiasma",
     "venue_label": "Kiasma",
     "title": "Emmi Venna: Remain in light",
@@ -6931,13 +4257,6 @@ window.SCRAPED_EVENTS = [
     "title": "Mirdja",
     "start_time": "2027-05-08T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Rósa &#038; Björk",
-    "start_time": "2027-05-08T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
     "venue": "universum",
@@ -7604,221 +4923,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/oliver-twist/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-09-07T18:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-09-08T18:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Kettutytön paluu",
     "start_time": "2027-09-08T19:00:00+03:00",
     "url": "https://universum.fi/events/kettutyton-paluu-8-9/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-09-09T18:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-09-11T12:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-09-11T17:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-09-18T12:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-09-18T17:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-09-20T18:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-09-24T18:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-09-25T12:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-09-25T17:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-01T18:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-02T12:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-02T17:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-10-05T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-10-06T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-10-07T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-08T18:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-09T12:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-09T17:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-10-12T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-10-13T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-10-14T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-15T18:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-16T12:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-16T17:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-18T18:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-10-19T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-10-20T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-10-21T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
   },
   {
     "venue": "universum",
@@ -7828,39 +4937,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/expeditionen-21-10/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-22T18:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-23T12:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-23T17:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "ANDETAG",
     "start_time": "2027-10-23T19:00:00+03:00",
     "url": "https://universum.fi/events/andetag-23-10/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-25T18:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
   },
   {
     "venue": "universum",
@@ -7870,53 +4951,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/andetag-25-10/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-10-26T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "ANDETAG",
     "start_time": "2027-10-26T19:00:00+03:00",
     "url": "https://universum.fi/events/andetag-26-10/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-10-27T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-10-28T18:30:00+03:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-29T18:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-30T12:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-10-30T17:00:00+03:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
   },
   {
     "venue": "universum",
@@ -7933,34 +4972,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/andetag-1-11/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-11-02T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-11-03T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-11-04T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-11-05T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "ANDETAG",
@@ -7975,41 +4986,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/andetag-9-11/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-11-10T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-11-11T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-11-12T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-11-13T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-11-13T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "ANDETAG",
@@ -8017,53 +4993,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/andetag-15-11/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-11-16T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "ANDETAG",
     "start_time": "2027-11-16T19:00:00+02:00",
     "url": "https://universum.fi/events/andetag-16-11/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-11-17T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-11-18T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-11-19T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-11-20T12:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-11-20T17:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
   },
   {
     "venue": "universum",
@@ -8080,234 +5014,10 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/andetag-22-11/"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-11-23T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "ANDETAG",
     "start_time": "2027-11-23T19:00:00+02:00",
     "url": "https://universum.fi/events/andetag-23-11/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-11-24T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-11-25T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-11-26T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-11-27T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-11-27T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-11-30T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-12-01T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-02T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-03T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-04T12:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-04T17:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-07T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-08T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-09T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-12-10T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-12-11T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-12-11T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-12-14T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-12-15T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-16T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-17T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-18T12:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-18T17:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-27T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-27T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Moulin Rouge! Musikaali",
-    "start_time": "2027-12-28T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-29T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-30T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-30T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-31T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Frozen",
-    "start_time": "2027-12-31T18:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/frozen/"
   }
 ];
