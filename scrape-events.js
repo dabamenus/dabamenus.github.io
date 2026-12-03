@@ -1356,6 +1356,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/no-no-2/"
   },
   {
+    "venue": "tekstintalo",
+    "venue_label": "Tekstin Talo",
+    "title": "Homoiskelmäorkesteri Harhavietti esittää: Keskitalven juhannustanssit",
+    "start_time": "2026-12-13T15:00:00+02:00",
+    "url": "https://www.tekstintalo.fi/tapahtumat/keskitalven-juhannustanssit-2026"
+  },
+  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "Joanna Haartti: Kaksoisolento",
@@ -1889,6 +1896,13 @@ window.SCRAPED_EVENTS = [
     "title": "&amp; Julia",
     "start_time": "2026-12-30T18:30:00+02:00",
     "url": "https://hkt.fi/esitykset/julia/"
+  },
+  {
+    "venue": "espoonteatteri",
+    "venue_label": "& Espoon Teatteri",
+    "title": "Rakastavaisten kuoro",
+    "start_time": "2026-12-31T14:00:00+02:00",
+    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
   },
   {
     "venue": "hkt",
@@ -5599,6 +5613,14 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/vinterkvallar-4-4/"
   },
   {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Tanssi ja leikki",
+    "start_time": "2027-04-05T00:00:00+03:00",
+    "end_time": "2027-04-05T23:59:00+03:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/2AFC6D05F8EE9FFF9913436A5E028DBD/tanssi-ja-leikki"
+  },
+  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "PALKINTOPUHETTA",
@@ -5944,6 +5966,14 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/vinterkvallar-10-4/"
   },
   {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Tanssi ja leikki",
+    "start_time": "2027-04-12T00:00:00+03:00",
+    "end_time": "2027-04-12T23:59:00+03:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/24672A9DAB2CA37007735CCFEBF8BEC1/tanssi-ja-leikki"
+  },
+  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Diptyk",
@@ -6203,6 +6233,14 @@ window.SCRAPED_EVENTS = [
     "title": "Vinterkvällar",
     "start_time": "2027-04-18T19:00:00+03:00",
     "url": "https://universum.fi/events/vinterkvallar-18-4/"
+  },
+  {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Tanssi ja leikki",
+    "start_time": "2027-04-19T00:00:00+03:00",
+    "end_time": "2027-04-19T23:59:00+03:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/FA87DC9B3C1E9D632FBEE24E3D78D497/tanssi-ja-leikki"
   },
   {
     "venue": "kansallisteatteri",
@@ -6480,6 +6518,14 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/vinterkvallar-25-4/"
   },
   {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Tanssi ja leikki",
+    "start_time": "2027-04-26T00:00:00+03:00",
+    "end_time": "2027-04-26T23:59:00+03:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/4D03A8F3AD3D7569CC89798C8C1539F3/tanssi-ja-leikki"
+  },
+  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Diptyk",
@@ -6685,6 +6731,14 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/bravotoga-30-4/"
   },
   {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Tanssi ja leikki",
+    "start_time": "2027-05-03T00:00:00+03:00",
+    "end_time": "2027-05-03T23:59:00+03:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/8775F6577929451807EEE2D03F398BAF/tanssi-ja-leikki"
+  },
+  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "Rósa &#038; Björk",
@@ -6877,6 +6931,14 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "caisa",
     "venue_label": "Caisa",
+    "title": "Tanssi ja leikki",
+    "start_time": "2027-05-10T00:00:00+03:00",
+    "end_time": "2027-05-10T23:59:00+03:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/660A1DF22F9E227E411DF0F22C147E68/tanssi-ja-leikki"
+  },
+  {
+    "venue": "caisa",
+    "venue_label": "Caisa",
     "title": "Taidetta taaperoille",
     "start_time": "2027-05-11T00:00:00+03:00",
     "end_time": "2027-05-11T23:59:00+03:00",
@@ -7001,6 +7063,14 @@ window.SCRAPED_EVENTS = [
     "title": "Soili 16.5 klo 19",
     "start_time": "2027-05-16T19:00:00+03:00",
     "url": "https://universum.fi/events/soili-16-5-klo-19/"
+  },
+  {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Tanssi ja leikki",
+    "start_time": "2027-05-17T00:00:00+03:00",
+    "end_time": "2027-05-17T23:59:00+03:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/87CDDBDE6804482DD4204C71013E7A56/tanssi-ja-leikki"
   },
   {
     "venue": "takomo",
@@ -7129,6 +7199,14 @@ window.SCRAPED_EVENTS = [
     "title": "Itku ja kusi – The madwoman in the attic",
     "start_time": "2027-05-22T13:00:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/itku-ja-kusi-madwoman-attic"
+  },
+  {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Tanssi ja leikki",
+    "start_time": "2027-05-24T00:00:00+03:00",
+    "end_time": "2027-05-24T23:59:00+03:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/ED085C2F376BDC4F6CC04CDD85D78BAC/tanssi-ja-leikki"
   },
   {
     "venue": "kansallisteatteri",
