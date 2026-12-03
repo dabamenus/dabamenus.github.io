@@ -458,7 +458,7 @@ window.SCRAPED_EVENTS = [
     "title": "Taidetta taaperoille",
     "start_time": "2026-12-03T00:00:00+02:00",
     "end_time": "2026-12-03T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/8EC343EB8E69786A30AE4A7043E05092/taidetta-taaperoille"
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/-1/taidetta-taaperoille"
   },
   {
     "venue": "hkt",
@@ -2844,6 +2844,14 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/kettutyton-paluu-31-1/"
   },
   {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Tanssi ja leikki",
+    "start_time": "2027-02-01T00:00:00+02:00",
+    "end_time": "2027-02-01T23:59:00+02:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/12B9BD5824AF719D83208A4FACB7F27D/tanssi-ja-leikki"
+  },
+  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "Rósa &#038; Björk",
@@ -3185,6 +3193,14 @@ window.SCRAPED_EVENTS = [
     "start_time": "2027-02-07T00:00:00+02:00",
     "end_time": "2027-02-07T23:59:00+02:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/4AB019D06CBC0C267984FFEB1AA3F386/siim-maaten-aapiskukko-aabitsa-kukk-abc-book-maunon-aapinen-suomen-ensi-ilta"
+  },
+  {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Tanssi ja leikki",
+    "start_time": "2027-02-08T00:00:00+02:00",
+    "end_time": "2027-02-08T23:59:00+02:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/102F294799C4E646A6788FD4B2CBBB57/tanssi-ja-leikki"
   },
   {
     "venue": "universum",
@@ -3537,6 +3553,14 @@ window.SCRAPED_EVENTS = [
     "title": "Eteläpohjalaisia",
     "start_time": "2027-02-14T14:00:00+02:00",
     "url": "https://teatteritakomo.fi/ohjelmisto/etelapohjalaisia-lahdenmaki-viitasaari/"
+  },
+  {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Tanssi ja leikki",
+    "start_time": "2027-02-15T00:00:00+02:00",
+    "end_time": "2027-02-15T23:59:00+02:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/7B570D3A5B6709B308C8F910FD7737BB/tanssi-ja-leikki"
   },
   {
     "venue": "kansallisteatteri",
@@ -4066,6 +4090,14 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/club-actone/"
   },
   {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Tanssi ja leikki",
+    "start_time": "2027-03-01T00:00:00+02:00",
+    "end_time": "2027-03-01T23:59:00+02:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/EF1A81E75591A318592E6ABCC34EB508/tanssi-ja-leikki"
+  },
+  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "PALKINTOPUHETTA",
@@ -4434,6 +4466,14 @@ window.SCRAPED_EVENTS = [
     "title": "Suuri naistenpäivän juhlakonsertti",
     "start_time": "2027-03-07T18:00:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/suuri-naistenpaivan-juhlakonsertti"
+  },
+  {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Tanssi ja leikki",
+    "start_time": "2027-03-08T00:00:00+02:00",
+    "end_time": "2027-03-08T23:59:00+02:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/3CEF9454B88E99C82F591ACB25D29D05/tanssi-ja-leikki"
   },
   {
     "venue": "ryhmateatteri",
@@ -4809,6 +4849,14 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/club-actone/"
   },
   {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Tanssi ja leikki",
+    "start_time": "2027-03-15T00:00:00+02:00",
+    "end_time": "2027-03-15T23:59:00+02:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/AC6A22200C75CF314AD5AB01F4248A43/tanssi-ja-leikki"
+  },
+  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "PALKINTOPUHETTA",
@@ -5173,6 +5221,14 @@ window.SCRAPED_EVENTS = [
     "title": "Club act!one",
     "start_time": "2027-03-20T21:00:00+02:00",
     "url": "https://hkt.fi/esitykset/club-actone/"
+  },
+  {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Tanssi ja leikki",
+    "start_time": "2027-03-22T00:00:00+02:00",
+    "end_time": "2027-03-22T23:59:00+02:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/A9570C8A155375175D4E83E8AF1D725C/tanssi-ja-leikki"
   },
   {
     "venue": "viirus",
