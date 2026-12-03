@@ -442,7 +442,7 @@ window.SCRAPED_EVENTS = [
     "title": "Tanssiteatteri Tsuumi & kulttuurikomppania Eloa: Arvo",
     "start_time": "2026-12-03T00:00:00+02:00",
     "end_time": "2026-12-03T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/1A2095C73AA939F35243464F7B094945/tanssiteatteri-tsuumi-kulttuurikomppania-eloa-arvo"
+    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/tanssiteatteri-tsuumi-kulttuurikomppania-eloa-arvo"
   },
   {
     "venue": "caisa",
@@ -480,13 +480,6 @@ window.SCRAPED_EVENTS = [
     "title": "Zodiak Laboratory:Tuulia Soininen",
     "start_time": "2026-12-03T15:00:00+00:00",
     "url": "https://zodiak.fi/fi/ohjelmisto/zodiak-laboratory-tuulia-soininen"
-  },
-  {
-    "venue": "kiasma",
-    "venue_label": "Kiasma",
-    "title": "Kauri Sorvari: Forevermore",
-    "start_time": "2026-12-03T18:00:00+02:00",
-    "url": "https://kiasma.fi/esitykset/kauri-sorvari-forevermore/"
   },
   {
     "venue": "kansallisteatteri",
