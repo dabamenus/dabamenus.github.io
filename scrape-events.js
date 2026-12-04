@@ -28,47 +28,12 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/1984/"
   },
   {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "Sandyrella",
-    "start_time": "2026-09-09T19:00:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/sandyrella/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "Sandyrella",
-    "start_time": "2026-09-11T19:00:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/sandyrella/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "Sandyrella",
-    "start_time": "2026-09-12T19:00:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/sandyrella/"
-  },
-  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Tanssi ja leikki",
     "start_time": "2026-09-14T00:00:00+03:00",
     "end_time": "2026-12-07T23:59:00+02:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/37A077C19A795C1F3A003FFE51535D21/tanssi-ja-leikki"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "Sandyrella",
-    "start_time": "2026-09-18T19:00:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/sandyrella/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "Sandyrella",
-    "start_time": "2026-09-19T19:00:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/sandyrella/"
   },
   {
     "venue": "zodiak",
@@ -190,13 +155,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://zodiak.fi/fi/ohjelmisto/keskustelua-viestinnasta-ja-taiteesta"
   },
   {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "Writing of Disaster",
-    "start_time": "2026-10-28T18:30:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/writing-of-disaster/"
-  },
-  {
     "venue": "zodiak",
     "venue_label": "Zodiak",
     "title": "Zodiak Laboratory:Lintu Lover & Edet Cane",
@@ -216,27 +174,6 @@ window.SCRAPED_EVENTS = [
     "title": "Zodiak Laboratory:Lintu Lover & Edet Cane",
     "start_time": "2026-10-30T15:00:00+00:00",
     "url": "https://zodiak.fi/fi/ohjelmisto/zodiak-laboratory-lintu-lover-edet-cane"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "Writing of Disaster",
-    "start_time": "2026-10-30T18:30:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/writing-of-disaster/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "Show Boudoir",
-    "start_time": "2026-10-30T19:30:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/show-boudoir/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "Writing of Disaster",
-    "start_time": "2026-10-31T18:30:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/writing-of-disaster/"
   },
   {
     "venue": "caisa",
@@ -263,20 +200,6 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
-    "title": "Writing of Disaster",
-    "start_time": "2026-11-06T18:30:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/writing-of-disaster/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "Writing of Disaster",
-    "start_time": "2026-11-09T18:30:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/writing-of-disaster/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
     "title": "Collage",
     "start_time": "2026-11-10T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/collage/"
@@ -284,44 +207,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
-    "title": "Writing of Disaster",
-    "start_time": "2026-11-11T18:30:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/writing-of-disaster/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "Writing of Disaster",
-    "start_time": "2026-11-12T18:30:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/writing-of-disaster/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
     "title": "Collage",
     "start_time": "2026-11-13T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/collage/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "Show Boudoir",
-    "start_time": "2026-11-13T21:00:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/show-boudoir/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "Writing of Disaster",
-    "start_time": "2026-11-15T13:00:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/writing-of-disaster/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "DRAMATIK PÅ MÅNDAG!",
-    "start_time": "2026-11-16T19:00:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/dramatik-pa-mandag/"
   },
   {
     "venue": "viirus",
@@ -352,26 +240,12 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/collage/"
   },
   {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "DRAMATIK PÅ MÅNDAG!",
-    "start_time": "2026-11-23T19:00:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/dramatik-pa-mandag/"
-  },
-  {
     "venue": "stoa",
     "venue_label": "Stoa",
     "title": "Hautakaupungin ääniä",
     "start_time": "2026-11-24T00:00:00+02:00",
     "end_time": "2026-12-07T23:59:00+02:00",
     "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/36C4948E59116CAB90B36C78F91A3A1D/hautakaupungin-ni"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "The Escape Room",
-    "start_time": "2026-11-25T19:00:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/the-escape-room/"
   },
   {
     "venue": "viirus",
@@ -383,13 +257,6 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
-    "title": "The Escape Room",
-    "start_time": "2026-11-26T19:00:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/the-escape-room/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
     "title": "Collage",
     "start_time": "2026-11-27T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/collage/"
@@ -397,37 +264,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
-    "title": "The Escape Room",
-    "start_time": "2026-11-27T19:00:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/the-escape-room/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "The Escape Room",
-    "start_time": "2026-11-28T19:00:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/the-escape-room/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
-    "title": "DRAMATIK PÅ MÅNDAG!",
-    "start_time": "2026-11-30T19:00:00+02:00",
-    "url": "https://viirus.fi/fi/esitykset/dramatik-pa-mandag/"
-  },
-  {
-    "venue": "viirus",
-    "venue_label": "Teater Viirus",
     "title": "Collage",
     "start_time": "2026-12-01T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/collage/"
-  },
-  {
-    "venue": "qteatteri",
-    "venue_label": "Q-Teatteri",
-    "title": "Suliko",
-    "start_time": "2026-12-01T18:30:00+02:00",
-    "url": "https://q-teatteri.fi/esitykset/suliko"
   },
   {
     "venue": "viirus",
@@ -503,20 +342,6 @@ window.SCRAPED_EVENTS = [
     "title": "Collage",
     "start_time": "2026-12-04T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/collage/"
-  },
-  {
-    "venue": "qteatteri",
-    "venue_label": "Q-Teatteri",
-    "title": "Suliko",
-    "start_time": "2026-12-04T18:30:00+02:00",
-    "url": "https://q-teatteri.fi/esitykset/suliko"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-04T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
   },
   {
     "venue": "kansallisteatteri",
@@ -689,13 +514,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://kiasma.fi/esitykset/kauri-sorvari-forevermore/"
   },
   {
-    "venue": "qteatteri",
-    "venue_label": "Q-Teatteri",
-    "title": "Suliko",
-    "start_time": "2026-12-05T18:30:00+02:00",
-    "url": "https://q-teatteri.fi/esitykset/suliko"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Viidakon villit naiset",
@@ -804,13 +622,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/"
   },
   {
-    "venue": "qteatteri",
-    "venue_label": "Q-Teatteri",
-    "title": "Suliko",
-    "start_time": "2026-12-08T18:30:00+02:00",
-    "url": "https://q-teatteri.fi/esitykset/suliko"
-  },
-  {
     "venue": "espoonteatteri",
     "venue_label": "& Espoon Teatteri",
     "title": "Rakastavaisten kuoro",
@@ -894,13 +705,6 @@ window.SCRAPED_EVENTS = [
     "title": "Valoa pimeyteen! Sandra Hagmanin eduskuntavaalien kampanjastartti",
     "start_time": "2026-12-09T17:00:00+02:00",
     "url": "https://www.tekstintalo.fi/tapahtumat/sandra-hagmanin-eduskuntavaalien-kampanjastartti"
-  },
-  {
-    "venue": "qteatteri",
-    "venue_label": "Q-Teatteri",
-    "title": "Suliko",
-    "start_time": "2026-12-09T18:30:00+02:00",
-    "url": "https://q-teatteri.fi/esitykset/suliko"
   },
   {
     "venue": "espoonteatteri",
@@ -1033,13 +837,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.tekstintalo.fi/tapahtumat/yhteisollinen-kirjoitushetki-1012"
   },
   {
-    "venue": "qteatteri",
-    "venue_label": "Q-Teatteri",
-    "title": "Suliko",
-    "start_time": "2026-12-10T18:30:00+02:00",
-    "url": "https://q-teatteri.fi/esitykset/suliko"
-  },
-  {
     "venue": "espoonteatteri",
     "venue_label": "& Espoon Teatteri",
     "title": "Rakastavaisten kuoro",
@@ -1125,13 +922,6 @@ window.SCRAPED_EVENTS = [
     "title": "Heavenly Father",
     "start_time": "2026-12-11T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/heavenly-father/"
-  },
-  {
-    "venue": "qteatteri",
-    "venue_label": "Q-Teatteri",
-    "title": "Suliko",
-    "start_time": "2026-12-11T18:30:00+02:00",
-    "url": "https://q-teatteri.fi/esitykset/suliko"
   },
   {
     "venue": "kansallisteatteri",
@@ -3044,6 +2834,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
   },
   {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "SEX, WEIGHTS AND INTERVAL TRAINING",
+    "start_time": "2027-02-05T19:00:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/sex-weights-and-interval-training/"
+  },
+  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "no-no",
@@ -3216,6 +3013,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Date Night ",
+    "start_time": "2027-02-09T19:00:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/date-night/"
+  },
+  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Kettutytön paluu",
@@ -3272,6 +3076,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/julia/"
   },
   {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "SEX, WEIGHTS AND INTERVAL TRAINING",
+    "start_time": "2027-02-10T19:00:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/sex-weights-and-interval-training/"
+  },
+  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Taidetta taaperoille",
@@ -3320,6 +3131,13 @@ window.SCRAPED_EVENTS = [
     "title": "&amp; Julia",
     "start_time": "2027-02-11T18:30:00+02:00",
     "url": "https://hkt.fi/esitykset/julia/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Date Night ",
+    "start_time": "2027-02-11T19:00:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/date-night/"
   },
   {
     "venue": "svenska",
@@ -3385,6 +3203,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
   },
   {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Date Night ",
+    "start_time": "2027-02-12T19:00:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/date-night/"
+  },
+  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "no-no",
@@ -3446,6 +3271,13 @@ window.SCRAPED_EVENTS = [
     "title": "alfabet",
     "start_time": "2027-02-13T14:00:00+02:00",
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Date Night ",
+    "start_time": "2027-02-13T15:00:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/date-night/"
   },
   {
     "venue": "espoonteatteri",
@@ -3540,6 +3372,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
   },
   {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "SEX, WEIGHTS AND INTERVAL TRAINING",
+    "start_time": "2027-02-15T19:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/sex-weights-and-interval-training/"
+  },
+  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Taidetta taaperoille",
@@ -3567,6 +3406,13 @@ window.SCRAPED_EVENTS = [
     "title": "Elolliset",
     "start_time": "2027-02-16T18:30:00+02:00",
     "url": "https://hkt.fi/esitykset/elolliset/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Date Night ",
+    "start_time": "2027-02-16T19:00:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/date-night/"
   },
   {
     "venue": "takomo",
@@ -3602,6 +3448,13 @@ window.SCRAPED_EVENTS = [
     "title": "Nauravan kulkurin tarina",
     "start_time": "2027-02-17T18:30:00+02:00",
     "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Date Night ",
+    "start_time": "2027-02-17T19:00:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/date-night/"
   },
   {
     "venue": "caisa",
@@ -3654,6 +3507,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/club-actone/"
   },
   {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "SEX, WEIGHTS AND INTERVAL TRAINING",
+    "start_time": "2027-02-18T19:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/sex-weights-and-interval-training/"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Starman",
@@ -3694,6 +3554,13 @@ window.SCRAPED_EVENTS = [
     "title": "&amp; Julia",
     "start_time": "2027-02-19T18:30:00+02:00",
     "url": "https://hkt.fi/esitykset/julia/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Date Night ",
+    "start_time": "2027-02-19T19:00:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/date-night/"
   },
   {
     "venue": "takomo",
@@ -3771,6 +3638,13 @@ window.SCRAPED_EVENTS = [
     "title": "Elolliset",
     "start_time": "2027-02-20T18:30:00+02:00",
     "url": "https://hkt.fi/esitykset/elolliset/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Date Night ",
+    "start_time": "2027-02-20T19:00:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/date-night/"
   },
   {
     "venue": "hkt",
@@ -5959,6 +5833,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Memory of a Memory ",
+    "start_time": "2027-04-13T17:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Kimberly-kimalaisen lento",
@@ -5978,6 +5859,13 @@ window.SCRAPED_EVENTS = [
     "title": "Rósa &#038; Björk",
     "start_time": "2027-04-13T18:30:00+03:00",
     "url": "https://hkt.fi/esitykset/rosa-bjork/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Memory of a Memory ",
+    "start_time": "2027-04-13T19:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
   },
   {
     "venue": "viirus",
@@ -6025,6 +5913,13 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
+    "title": "Memory of a Memory ",
+    "start_time": "2027-04-15T17:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
     "title": "Diptyk",
     "start_time": "2027-04-15T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/diptyk/"
@@ -6042,6 +5937,20 @@ window.SCRAPED_EVENTS = [
     "title": "Ihmisiä ja kanoja",
     "start_time": "2027-04-15T18:30:00+03:00",
     "url": "https://hkt.fi/esitykset/ihmisia-ja-kanoja/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Memory of a Memory ",
+    "start_time": "2027-04-15T19:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Memory of a Memory ",
+    "start_time": "2027-04-16T17:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
   },
   {
     "venue": "viirus",
@@ -6105,6 +6014,13 @@ window.SCRAPED_EVENTS = [
     "title": "Laulujoutsen",
     "start_time": "2027-04-16T19:00:00+03:00",
     "url": "https://universum.fi/events/laulujoutsen-16-4/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Memory of a Memory ",
+    "start_time": "2027-04-16T19:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
   },
   {
     "venue": "kansallisteatteri",
@@ -6237,6 +6153,13 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
+    "title": "Memory of a Memory ",
+    "start_time": "2027-04-20T17:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
     "title": "Diptyk",
     "start_time": "2027-04-20T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/diptyk/"
@@ -6284,11 +6207,25 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/laulujoutsen-20-4/"
   },
   {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Memory of a Memory ",
+    "start_time": "2027-04-20T19:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
+  },
+  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "Rósa &#038; Björk",
     "start_time": "2027-04-21T13:00:00+03:00",
     "url": "https://hkt.fi/esitykset/rosa-bjork/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Memory of a Memory ",
+    "start_time": "2027-04-21T17:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
   },
   {
     "venue": "viirus",
@@ -6333,12 +6270,26 @@ window.SCRAPED_EVENTS = [
     "url": "https://svenskateatern.fi/fi/ohjelmisto/balladeja-ja-havyttomyyksia/"
   },
   {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Memory of a Memory ",
+    "start_time": "2027-04-21T19:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
+  },
+  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Taidetta taaperoille",
     "start_time": "2027-04-22T00:00:00+03:00",
     "end_time": "2027-04-22T23:59:00+03:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/9FF56AE99A15362F29CCF9BF2B2D97E4/taidetta-taaperoille"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Memory of a Memory ",
+    "start_time": "2027-04-22T17:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
   },
   {
     "venue": "ryhmateatteri",
@@ -6360,6 +6311,20 @@ window.SCRAPED_EVENTS = [
     "title": "EX",
     "start_time": "2027-04-22T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Memory of a Memory ",
+    "start_time": "2027-04-22T19:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Memory of a Memory ",
+    "start_time": "2027-04-23T17:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
   },
   {
     "venue": "viirus",
@@ -6402,6 +6367,13 @@ window.SCRAPED_EVENTS = [
     "title": "Laulujoutsen",
     "start_time": "2027-04-23T19:00:00+03:00",
     "url": "https://universum.fi/events/laulujoutsen-23-4/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "Memory of a Memory ",
+    "start_time": "2027-04-23T19:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
   },
   {
     "venue": "kansallisteatteri",
@@ -7014,6 +6986,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/itku-ja-kusi-madwoman-attic"
   },
   {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "NEST",
+    "start_time": "2027-05-15T18:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/nest/"
+  },
+  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Soili 16.5 klo 19",
@@ -7049,6 +7028,13 @@ window.SCRAPED_EVENTS = [
     "start_time": "2027-05-18T00:00:00+03:00",
     "end_time": "2027-05-18T23:59:00+03:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/3308EB959CB77F88DBFE445A1D40C4C3/taidetta-taaperoille"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "NEST",
+    "start_time": "2027-05-18T18:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/nest/"
   },
   {
     "venue": "takomo",
@@ -7129,6 +7115,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/C26F72C7233335F8C61797BD1CD80D7E/taidetta-taaperoille"
   },
   {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "NEST",
+    "start_time": "2027-05-20T18:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/nest/"
+  },
+  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "Puhutaan Richardista",
@@ -7155,6 +7148,13 @@ window.SCRAPED_EVENTS = [
     "title": "Itku ja kusi – The madwoman in the attic",
     "start_time": "2027-05-22T13:00:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/itku-ja-kusi-madwoman-attic"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "NEST",
+    "start_time": "2027-05-22T18:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/nest/"
   },
   {
     "venue": "caisa",
@@ -7186,6 +7186,20 @@ window.SCRAPED_EVENTS = [
     "start_time": "2027-05-27T00:00:00+03:00",
     "end_time": "2027-05-27T23:59:00+03:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/32FAE44A7507C0C76A7D797097671A46/taidetta-taaperoille"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "NEST",
+    "start_time": "2027-05-27T18:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/nest/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "NEST",
+    "start_time": "2027-05-29T16:00:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/nest/"
   },
   {
     "venue": "ryhmateatteri",
