@@ -320,41 +320,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/collage/"
   },
   {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Lady T",
-    "start_time": "2026-12-04T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/lady-t-0"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Viides askel",
-    "start_time": "2026-12-04T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/viides-askel"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Toinen tasavalta",
-    "start_time": "2026-12-04T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-04T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2026-12-04T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "Joanna Haartti: Kaksoisolento",
@@ -381,20 +346,6 @@ window.SCRAPED_EVENTS = [
     "title": "Tommy Körberg – Unplugged",
     "start_time": "2026-12-04T19:00:00+02:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/tommy-korberg-unplugged/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-04T19:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2026-12-04T19:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
   },
   {
     "venue": "stoa",
@@ -8072,6 +8023,13 @@ window.SCRAPED_EVENTS = [
     "title": "Moulin Rouge! Musikaali",
     "start_time": "2027-11-27T18:30:00+02:00",
     "url": "https://hkt.fi/esitykset/moulin-rouge-musikaali/"
+  },
+  {
+    "venue": "universum",
+    "venue_label": "Universum",
+    "title": "ANDETAG",
+    "start_time": "2027-11-27T19:00:00+02:00",
+    "url": "https://universum.fi/events/andetag-27-11/"
   },
   {
     "venue": "hkt",
