@@ -336,13 +336,6 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "svenska",
     "venue_label": "Svenska Teatern",
-    "title": "Balladeja ja hävyttömyyksiä",
-    "start_time": "2026-12-04T19:00:00+02:00",
-    "url": "https://svenskateatern.fi/fi/ohjelmisto/balladeja-ja-havyttomyyksia/"
-  },
-  {
-    "venue": "svenska",
-    "venue_label": "Svenska Teatern",
     "title": "Tommy Körberg – Unplugged",
     "start_time": "2026-12-04T19:00:00+02:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/tommy-korberg-unplugged/"
@@ -425,13 +418,6 @@ window.SCRAPED_EVENTS = [
     "title": "Tekstin talon kirjamarkkinat 2026",
     "start_time": "2026-12-05T14:00:00+02:00",
     "url": "https://www.tekstintalo.fi/tapahtumat/tekstin-talon-kirjamarkkinat-2026-0512"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-05T14:00:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
   },
   {
     "venue": "kiasma",
@@ -2491,7 +2477,7 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "svenska",
     "venue_label": "Svenska Teatern",
-    "title": "Litteraturfestivalen Gränslöst 2027: ”Rajattoman naiivi ja realistinen”",
+    "title": "Kirjallisuusfestivaali Gränslöst 2027: ”Rajattoman naiivi ja realistinen”",
     "start_time": "2027-01-30T19:00:00+02:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/litteraturfestivalen-granslost-valitila/"
   },
@@ -3418,13 +3404,6 @@ window.SCRAPED_EVENTS = [
     "title": "Nattland",
     "start_time": "2027-02-18T19:00:00+02:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/nattland/"
-  },
-  {
-    "venue": "svenska",
-    "venue_label": "Svenska Teatern",
-    "title": "Balladeja ja hävyttömyyksiä",
-    "start_time": "2027-02-18T19:00:00+02:00",
-    "url": "https://svenskateatern.fi/fi/ohjelmisto/balladeja-ja-havyttomyyksia/"
   },
   {
     "venue": "hkt",
@@ -4379,13 +4358,6 @@ window.SCRAPED_EVENTS = [
     "title": "Pelle Svanslös",
     "start_time": "2027-03-10T19:00:00+02:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/pelle-svanslos/"
-  },
-  {
-    "venue": "svenska",
-    "venue_label": "Svenska Teatern",
-    "title": "Balladeja ja hävyttömyyksiä",
-    "start_time": "2027-03-10T19:00:00+02:00",
-    "url": "https://svenskateatern.fi/fi/ohjelmisto/balladeja-ja-havyttomyyksia/"
   },
   {
     "venue": "caisa",
@@ -6190,13 +6162,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://svenskateatern.fi/fi/ohjelmisto/nattland/"
   },
   {
-    "venue": "svenska",
-    "venue_label": "Svenska Teatern",
-    "title": "Balladeja ja hävyttömyyksiä",
-    "start_time": "2027-04-21T19:00:00+03:00",
-    "url": "https://svenskateatern.fi/fi/ohjelmisto/balladeja-ja-havyttomyyksia/"
-  },
-  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Memory of a Memory ",
@@ -6890,13 +6855,6 @@ window.SCRAPED_EVENTS = [
     "title": "Änglagård",
     "start_time": "2027-05-13T19:00:00+03:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/anglagard/"
-  },
-  {
-    "venue": "svenska",
-    "venue_label": "Svenska Teatern",
-    "title": "Balladeja ja hävyttömyyksiä",
-    "start_time": "2027-05-13T19:00:00+03:00",
-    "url": "https://svenskateatern.fi/fi/ohjelmisto/balladeja-ja-havyttomyyksia/"
   },
   {
     "venue": "kansallisteatteri",
