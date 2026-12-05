@@ -334,22 +334,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://svenskateatern.fi/fi/ohjelmisto/tommy-korberg-unplugged/"
   },
   {
-    "venue": "stoa",
-    "venue_label": "Stoa",
-    "title": "Ballet Finland: KEHÄ",
-    "start_time": "2026-12-05T00:00:00+02:00",
-    "end_time": "2026-12-05T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/ballet-finland-keh"
-  },
-  {
-    "venue": "stoa",
-    "venue_label": "Stoa",
-    "title": "Tanssiteatteri Tsuumi & kulttuurikomppania Eloa: Arvo",
-    "start_time": "2026-12-05T00:00:00+02:00",
-    "end_time": "2026-12-05T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/tanssiteatteri-tsuumi-kulttuurikomppania-eloa-arvo"
-  },
-  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "Liisa pelimaassa",
