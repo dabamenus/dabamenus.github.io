@@ -346,7 +346,7 @@ window.SCRAPED_EVENTS = [
     "title": "Ballet Finland: KEHÄ",
     "start_time": "2026-12-05T00:00:00+02:00",
     "end_time": "2026-12-05T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/77957FF8DDAF43BDDB83CEA0B40AC983/ballet-finland-keh"
+    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/ballet-finland-keh"
   },
   {
     "venue": "stoa",
@@ -354,7 +354,7 @@ window.SCRAPED_EVENTS = [
     "title": "Tanssiteatteri Tsuumi & kulttuurikomppania Eloa: Arvo",
     "start_time": "2026-12-05T00:00:00+02:00",
     "end_time": "2026-12-05T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/1FB4A0F24E2B543A7E832C7C7FD1FD81/tanssiteatteri-tsuumi-kulttuurikomppania-eloa-arvo"
+    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/tanssiteatteri-tsuumi-kulttuurikomppania-eloa-arvo"
   },
   {
     "venue": "hkt",
@@ -418,13 +418,6 @@ window.SCRAPED_EVENTS = [
     "title": "Tekstin talon kirjamarkkinat 2026",
     "start_time": "2026-12-05T14:00:00+02:00",
     "url": "https://www.tekstintalo.fi/tapahtumat/tekstin-talon-kirjamarkkinat-2026-0512"
-  },
-  {
-    "venue": "kiasma",
-    "venue_label": "Kiasma",
-    "title": "Kauri Sorvari: Forevermore",
-    "start_time": "2026-12-05T15:00:00+02:00",
-    "url": "https://kiasma.fi/esitykset/kauri-sorvari-forevermore/"
   },
   {
     "venue": "kansallisteatteri",
