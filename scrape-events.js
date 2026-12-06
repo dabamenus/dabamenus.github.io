@@ -269,6 +269,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/collage/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Suliko",
+    "start_time": "2026-12-01T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/suliko"
+  },
+  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Collage",
@@ -313,81 +320,18 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/collage/"
   },
   {
-    "venue": "takomo",
-    "venue_label": "Teatteri Takomo",
-    "title": "Joanna Haartti: Kaksoisolento",
-    "start_time": "2026-12-04T19:00:00+02:00",
-    "url": "https://teatteritakomo.fi/ohjelmisto/joanna-haartti-viiksi-instituutti-kaksoisolento/"
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Suliko",
+    "start_time": "2026-12-04T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/suliko"
   },
   {
-    "venue": "svenska",
-    "venue_label": "Svenska Teatern",
-    "title": "Mehrnoosh Zolfaghari: Awakening",
-    "start_time": "2026-12-04T19:00:00+02:00",
-    "url": "https://svenskateatern.fi/fi/ohjelmisto/mehrnoosh-zolfaghari/"
-  },
-  {
-    "venue": "svenska",
-    "venue_label": "Svenska Teatern",
-    "title": "Tommy Körberg – Unplugged",
-    "start_time": "2026-12-04T19:00:00+02:00",
-    "url": "https://svenskateatern.fi/fi/ohjelmisto/tommy-korberg-unplugged/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-05T12:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "När Baba faller i poolen är kl. 23.47",
-    "start_time": "2026-12-05T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/nar-baba-faller-i-poolen-ar-kl-23-47/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2026-12-05T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-05T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2026-12-05T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Suliko",
     "start_time": "2026-12-05T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2026-12-05T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2026-12-05T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
+    "url": "https://q-teatteri.fi/esitykset/suliko"
   },
   {
     "venue": "svenska",
@@ -395,13 +339,6 @@ window.SCRAPED_EVENTS = [
     "title": "Perhelauantai 5.12. – avoimet ovet!",
     "start_time": "2026-12-05T19:00:00+02:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/perhelauantai/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2026-12-05T19:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
   },
   {
     "venue": "caisa",
@@ -461,6 +398,13 @@ window.SCRAPED_EVENTS = [
     "title": "Kaksitoista lahjaa Joulupukille",
     "start_time": "2026-12-08T10:00:00+02:00",
     "url": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Suliko",
+    "start_time": "2026-12-08T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/suliko"
   },
   {
     "venue": "espoonteatteri",
@@ -546,6 +490,13 @@ window.SCRAPED_EVENTS = [
     "title": "Valoa pimeyteen! Sandra Hagmanin eduskuntavaalien kampanjastartti",
     "start_time": "2026-12-09T17:00:00+02:00",
     "url": "https://www.tekstintalo.fi/tapahtumat/sandra-hagmanin-eduskuntavaalien-kampanjastartti"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Suliko",
+    "start_time": "2026-12-09T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/suliko"
   },
   {
     "venue": "espoonteatteri",
@@ -678,6 +629,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.tekstintalo.fi/tapahtumat/yhteisollinen-kirjoitushetki-1012"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Suliko",
+    "start_time": "2026-12-10T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/suliko"
+  },
+  {
     "venue": "espoonteatteri",
     "venue_label": "& Espoon Teatteri",
     "title": "Rakastavaisten kuoro",
@@ -763,6 +721,13 @@ window.SCRAPED_EVENTS = [
     "title": "Heavenly Father",
     "start_time": "2026-12-11T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/heavenly-father/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Suliko",
+    "start_time": "2026-12-11T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/suliko"
   },
   {
     "venue": "kansallisteatteri",
@@ -3954,6 +3919,13 @@ window.SCRAPED_EVENTS = [
     "start_time": "2027-03-05T00:00:00+02:00",
     "end_time": "2027-03-05T23:59:00+02:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/225B0E964243E5F943E24C86AC037412/dash-che-patriotic-body-training"
+  },
+  {
+    "venue": "espoonteatteri",
+    "venue_label": "& Espoon Teatteri",
+    "title": "Esikaupungin enkelit",
+    "start_time": "2027-03-05T18:30:00+02:00",
+    "url": "https://espoonteatteri.fi/ohjelmisto/esikaupungin-enkelit/"
   },
   {
     "venue": "ryhmateatteri",
