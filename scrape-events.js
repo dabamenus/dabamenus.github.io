@@ -28,14 +28,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/1984/"
   },
   {
-    "venue": "caisa",
-    "venue_label": "Caisa",
-    "title": "Tanssi ja leikki",
-    "start_time": "2026-09-14T00:00:00+03:00",
-    "end_time": "2026-12-07T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/-1/tanssi-ja-leikki"
-  },
-  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Collage",
@@ -170,14 +162,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/collage/"
   },
   {
-    "venue": "stoa",
-    "venue_label": "Stoa",
-    "title": "Hautakaupungin ääniä",
-    "start_time": "2026-11-24T00:00:00+02:00",
-    "end_time": "2026-12-07T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/36C4948E59116CAB90B36C78F91A3A1D/hautakaupungin-ni"
-  },
-  {
     "venue": "zodiak",
     "venue_label": "Zodiak",
     "title": "Marika Peura:Imperial Stage",
@@ -269,14 +253,6 @@ window.SCRAPED_EVENTS = [
     "title": "Marika Peura:Imperial Stage",
     "start_time": "2026-12-05T13:00:00+00:00",
     "url": "https://zodiak.fi/fi/ohjelmisto/imperial-stage"
-  },
-  {
-    "venue": "caisa",
-    "venue_label": "Caisa",
-    "title": "Tanssi ja leikki",
-    "start_time": "2026-12-07T00:00:00+02:00",
-    "end_time": "2026-12-07T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/-1/tanssi-ja-leikki"
   },
   {
     "venue": "kansallisteatteri",
@@ -536,6 +512,13 @@ window.SCRAPED_EVENTS = [
     "title": "Liisa pelimaassa",
     "start_time": "2026-12-10T12:00:00+02:00",
     "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
+  },
+  {
+    "venue": "tekstintalo",
+    "venue_label": "Tekstin Talo",
+    "title": "Making Space",
+    "start_time": "2026-12-10T13:00:00+02:00",
+    "url": "https://www.tekstintalo.fi/tapahtumat/making-space"
   },
   {
     "venue": "hkt",
@@ -4829,6 +4812,20 @@ window.SCRAPED_EVENTS = [
     "title": "Puhutaan Richardista",
     "start_time": "2027-03-19T19:00:00+02:00",
     "url": "https://teatteritakomo.fi/ohjelmisto/puhutaan-richardista/"
+  },
+  {
+    "venue": "svenska",
+    "venue_label": "Svenska Teatern",
+    "title": "Mehrnoosh Zolfaghari: Awakening",
+    "start_time": "2027-03-19T19:00:00+02:00",
+    "url": "https://svenskateatern.fi/fi/ohjelmisto/mehrnoosh-zolfaghari/"
+  },
+  {
+    "venue": "svenska",
+    "venue_label": "Svenska Teatern",
+    "title": "Tommy Körberg – Unplugged",
+    "start_time": "2027-03-19T19:00:00+02:00",
+    "url": "https://svenskateatern.fi/fi/ohjelmisto/tommy-korberg-unplugged/"
   },
   {
     "venue": "universum",
