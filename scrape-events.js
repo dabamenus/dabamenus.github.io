@@ -5550,6 +5550,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
+    "venue": "hkt",
+    "venue_label": "HKT",
+    "title": "Fanfare for the Inner Child&#8217;s Nightmare",
+    "start_time": "2027-04-08T19:30:00+03:00",
+    "url": "https://hkt.fi/esitykset/fanfare-for-the-inner-childs-nightmare/"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Kimberly-kimalaisen lento",
@@ -5704,6 +5711,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/vinterkvallar-10-4/"
   },
   {
+    "venue": "hkt",
+    "venue_label": "HKT",
+    "title": "Fanfare for the Inner Child&#8217;s Nightmare",
+    "start_time": "2027-04-10T19:30:00+03:00",
+    "url": "https://hkt.fi/esitykset/fanfare-for-the-inner-childs-nightmare/"
+  },
+  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Tanssi ja leikki",
@@ -5816,6 +5830,13 @@ window.SCRAPED_EVENTS = [
     "title": "EX",
     "start_time": "2027-04-14T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
+  },
+  {
+    "venue": "hkt",
+    "venue_label": "HKT",
+    "title": "Fanfare for the Inner Child&#8217;s Nightmare",
+    "start_time": "2027-04-14T19:30:00+03:00",
+    "url": "https://hkt.fi/esitykset/fanfare-for-the-inner-childs-nightmare/"
   },
   {
     "venue": "caisa",
@@ -6043,6 +6064,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/laulujoutsen-17-4/"
   },
   {
+    "venue": "hkt",
+    "venue_label": "HKT",
+    "title": "Fanfare for the Inner Child&#8217;s Nightmare",
+    "start_time": "2027-04-17T19:30:00+03:00",
+    "url": "https://hkt.fi/esitykset/fanfare-for-the-inner-childs-nightmare/"
+  },
+  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Vinterkvällar",
@@ -6084,6 +6112,13 @@ window.SCRAPED_EVENTS = [
     "title": "Vinterkvällar",
     "start_time": "2027-04-19T19:00:00+03:00",
     "url": "https://universum.fi/events/vinterkvallar-19-4/"
+  },
+  {
+    "venue": "hkt",
+    "venue_label": "HKT",
+    "title": "Fanfare for the Inner Child&#8217;s Nightmare",
+    "start_time": "2027-04-19T19:30:00+03:00",
+    "url": "https://hkt.fi/esitykset/fanfare-for-the-inner-childs-nightmare/"
   },
   {
     "venue": "caisa",
@@ -6162,6 +6197,13 @@ window.SCRAPED_EVENTS = [
     "title": "Memory of a Memory ",
     "start_time": "2027-04-20T19:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
+  },
+  {
+    "venue": "hkt",
+    "venue_label": "HKT",
+    "title": "Fanfare for the Inner Child&#8217;s Nightmare",
+    "start_time": "2027-04-20T19:30:00+03:00",
+    "url": "https://hkt.fi/esitykset/fanfare-for-the-inner-childs-nightmare/"
   },
   {
     "venue": "hkt",
@@ -6333,6 +6375,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/memory-of-a-memory/"
   },
   {
+    "venue": "hkt",
+    "venue_label": "HKT",
+    "title": "Fanfare for the Inner Child&#8217;s Nightmare",
+    "start_time": "2027-04-23T19:30:00+03:00",
+    "url": "https://hkt.fi/esitykset/fanfare-for-the-inner-childs-nightmare/"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Taru hohtavasta helmestä",
@@ -6394,6 +6443,13 @@ window.SCRAPED_EVENTS = [
     "title": "Rósa &#038; Björk",
     "start_time": "2027-04-24T18:30:00+03:00",
     "url": "https://hkt.fi/esitykset/rosa-bjork/"
+  },
+  {
+    "venue": "hkt",
+    "venue_label": "HKT",
+    "title": "Fanfare for the Inner Child&#8217;s Nightmare",
+    "start_time": "2027-04-24T19:30:00+03:00",
+    "url": "https://hkt.fi/esitykset/fanfare-for-the-inner-childs-nightmare/"
   },
   {
     "venue": "universum",
@@ -6503,6 +6559,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/laulujoutsen-27-4/"
   },
   {
+    "venue": "hkt",
+    "venue_label": "HKT",
+    "title": "Fanfare for the Inner Child&#8217;s Nightmare",
+    "start_time": "2027-04-27T19:30:00+03:00",
+    "url": "https://hkt.fi/esitykset/fanfare-for-the-inner-childs-nightmare/"
+  },
+  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Diptyk",
@@ -6586,6 +6649,13 @@ window.SCRAPED_EVENTS = [
     "title": "Laulujoutsen",
     "start_time": "2027-04-29T19:00:00+03:00",
     "url": "https://universum.fi/events/laulujoutsen-29-4/"
+  },
+  {
+    "venue": "hkt",
+    "venue_label": "HKT",
+    "title": "Fanfare for the Inner Child&#8217;s Nightmare",
+    "start_time": "2027-04-29T19:30:00+03:00",
+    "url": "https://hkt.fi/esitykset/fanfare-for-the-inner-childs-nightmare/"
   },
   {
     "venue": "kansallisteatteri",
