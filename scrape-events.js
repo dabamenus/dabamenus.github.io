@@ -255,20 +255,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://zodiak.fi/fi/ohjelmisto/imperial-stage"
   },
   {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Kirjailijat lavalla",
-    "start_time": "2026-12-07T17:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/kirjailijat-lavalla"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-07T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
     "venue": "universum",
     "venue_label": "Universum",
     "title": "Kettutytön paluu",
