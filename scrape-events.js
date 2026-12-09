@@ -255,53 +255,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://zodiak.fi/fi/ohjelmisto/imperial-stage"
   },
   {
-    "venue": "universum",
-    "venue_label": "Universum",
-    "title": "Kettutytön paluu",
-    "start_time": "2026-12-07T19:00:00+02:00",
-    "url": "https://universum.fi/events/kettutyton-paluu-7-12/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kaksitoista lahjaa Joulupukille",
-    "start_time": "2026-12-08T10:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/"
-  },
-  {
     "venue": "zodiak",
     "venue_label": "Zodiak",
     "title": "Marika Peura:Imperial Stage",
     "start_time": "2026-12-08T17:00:00+00:00",
     "url": "https://zodiak.fi/fi/ohjelmisto/imperial-stage"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-08T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "När Baba faller i poolen är kl. 23.47",
-    "start_time": "2026-12-08T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nar-baba-faller-i-poolen-ar-kl-23-47/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kurtturuusut",
-    "start_time": "2026-12-08T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kurtturuusut/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-08T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "stoa",
@@ -4182,6 +4140,13 @@ window.SCRAPED_EVENTS = [
     "title": "Karolina Ginman:Aftonvandring",
     "start_time": "2027-03-08T17:00:00+00:00",
     "url": "https://zodiak.fi/fi/ohjelmisto/aftonvandring"
+  },
+  {
+    "venue": "espoonteatteri",
+    "venue_label": "& Espoon Teatteri",
+    "title": "Esikaupungin enkelit",
+    "start_time": "2027-03-08T18:30:00+02:00",
+    "url": "https://espoonteatteri.fi/ohjelmisto/esikaupungin-enkelit/"
   },
   {
     "venue": "ryhmateatteri",
