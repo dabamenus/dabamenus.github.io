@@ -204,6 +204,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/collage/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Suliko",
+    "start_time": "2026-12-01T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/suliko"
+  },
+  {
     "venue": "zodiak",
     "venue_label": "Zodiak",
     "title": "Marika Peura:Imperial Stage",
@@ -248,11 +255,25 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/collage/"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Suliko",
+    "start_time": "2026-12-04T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/suliko"
+  },
+  {
     "venue": "zodiak",
     "venue_label": "Zodiak",
     "title": "Marika Peura:Imperial Stage",
     "start_time": "2026-12-05T13:00:00+00:00",
     "url": "https://zodiak.fi/fi/ohjelmisto/imperial-stage"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Suliko",
+    "start_time": "2026-12-05T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/suliko"
   },
   {
     "venue": "zodiak",
@@ -262,12 +283,26 @@ window.SCRAPED_EVENTS = [
     "url": "https://zodiak.fi/fi/ohjelmisto/imperial-stage"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Suliko",
+    "start_time": "2026-12-08T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/suliko"
+  },
+  {
     "venue": "stoa",
     "venue_label": "Stoa",
     "title": "Ballet Finland: KEHÄ",
     "start_time": "2026-12-09T00:00:00+02:00",
     "end_time": "2026-12-09T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/46257DE003E25E252501D49FFFA717CD/ballet-finland-keh"
+    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/ballet-finland-keh"
+  },
+  {
+    "venue": "tekstintalo",
+    "venue_label": "Tekstin Talo",
+    "title": "Ukrainalaista sarjakuvaa",
+    "start_time": "2026-12-09T09:00:00+02:00",
+    "url": "https://www.tekstintalo.fi/tapahtumat/ukrainalaista-sarjakuvaa"
   },
   {
     "venue": "hkt",
@@ -291,18 +326,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://zodiak.fi/fi/ohjelmisto/imperial-stage"
   },
   {
-    "venue": "tekstintalo",
-    "venue_label": "Tekstin Talo",
-    "title": "Valoa pimeyteen! Sandra Hagmanin eduskuntavaalien kampanjastartti",
-    "start_time": "2026-12-09T17:00:00+02:00",
-    "url": "https://www.tekstintalo.fi/tapahtumat/sandra-hagmanin-eduskuntavaalien-kampanjastartti"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Suliko",
     "start_time": "2026-12-09T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
+    "url": "https://q-teatteri.fi/esitykset/suliko"
   },
   {
     "venue": "kansallisteatteri",
@@ -442,6 +470,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://zodiak.fi/fi/ohjelmisto/imperial-stage"
   },
   {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Suliko",
+    "start_time": "2026-12-10T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/suliko"
+  },
+  {
     "venue": "espoonteatteri",
     "venue_label": "& Espoon Teatteri",
     "title": "Rakastavaisten kuoro",
@@ -527,6 +562,13 @@ window.SCRAPED_EVENTS = [
     "title": "Heavenly Father",
     "start_time": "2026-12-11T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/heavenly-father/"
+  },
+  {
+    "venue": "qteatteri",
+    "venue_label": "Q-Teatteri",
+    "title": "Suliko",
+    "start_time": "2026-12-11T18:30:00+02:00",
+    "url": "https://q-teatteri.fi/esitykset/suliko"
   },
   {
     "venue": "kansallisteatteri",
@@ -1141,6 +1183,13 @@ window.SCRAPED_EVENTS = [
     "title": "Rakastavaisten kuoro",
     "start_time": "2026-12-19T14:00:00+02:00",
     "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
+  },
+  {
+    "venue": "takomo",
+    "venue_label": "Teatteri Takomo",
+    "title": "LUKUDRAAMA: Sinulle, Kielo",
+    "start_time": "2026-12-19T18:00:00+02:00",
+    "url": "https://teatteritakomo.fi/ohjelmisto/____taija-helminen____-sinulle-kielo-lukudraama/"
   },
   {
     "venue": "takomo",
@@ -2154,10 +2203,10 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "caisa",
     "venue_label": "Caisa",
-    "title": "Siim Maaten: Aapiskukko / Aabitsa kukk / ABC Book (Maunon aapinen) | Suomen ensi-ilta",
+    "title": "Siim Maaten: Maunon oma Aapinen/Aabitsa kukk/ABC Book",
     "start_time": "2027-01-30T00:00:00+02:00",
     "end_time": "2027-01-30T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/F05C8304842484209F03B530288F3C4A/siim-maaten-aapiskukko-aabitsa-kukk-abc-book-maunon-aapinen-suomen-ensi-ilta"
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/F05C8304842484209F03B530288F3C4A/siim-maaten-maunon-oma-aapinen-aabitsa-kukk-abc-book"
   },
   {
     "venue": "espoonteatteri",
@@ -2353,10 +2402,10 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "caisa",
     "venue_label": "Caisa",
-    "title": "Siim Maaten: Aapiskukko / Aabitsa kukk / ABC Book (Maunon aapinen) | Suomen ensi-ilta",
+    "title": "Siim Maaten: Maunon oma Aapinen/Aabitsa kukk/ABC Book",
     "start_time": "2027-02-03T00:00:00+02:00",
     "end_time": "2027-02-03T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/696B126056273E7071DEB41FE4AE95E5/siim-maaten-aapiskukko-aabitsa-kukk-abc-book-maunon-aapinen-suomen-ensi-ilta"
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/696B126056273E7071DEB41FE4AE95E5/siim-maaten-maunon-oma-aapinen-aabitsa-kukk-abc-book"
   },
   {
     "venue": "espoonteatteri",
@@ -2418,10 +2467,10 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "caisa",
     "venue_label": "Caisa",
-    "title": "Siim Maaten: Aapiskukko / Aabitsa kukk / ABC Book (Maunon aapinen) | Suomen ensi-ilta",
+    "title": "Siim Maaten: Maunon oma Aapinen/Aabitsa kukk/ABC Book",
     "start_time": "2027-02-04T00:00:00+02:00",
     "end_time": "2027-02-04T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/1FDB4BD311B3A8B1FD9E5E9DC4DE5FE7/siim-maaten-aapiskukko-aabitsa-kukk-abc-book-maunon-aapinen-suomen-ensi-ilta"
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/1FDB4BD311B3A8B1FD9E5E9DC4DE5FE7/siim-maaten-maunon-oma-aapinen-aabitsa-kukk-abc-book"
   },
   {
     "venue": "hkt",
@@ -2475,10 +2524,10 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "caisa",
     "venue_label": "Caisa",
-    "title": "Siim Maaten: Aapiskukko / Aabitsa kukk / ABC Book (Maunon aapinen) | Suomen ensi-ilta",
+    "title": "Siim Maaten: Maunon oma Aapinen/Aabitsa kukk/ABC Book",
     "start_time": "2027-02-05T00:00:00+02:00",
     "end_time": "2027-02-05T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/03A9B682F34D5075B5EE44517E2768B2/siim-maaten-aapiskukko-aabitsa-kukk-abc-book-maunon-aapinen-suomen-ensi-ilta"
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/03A9B682F34D5075B5EE44517E2768B2/siim-maaten-maunon-oma-aapinen-aabitsa-kukk-abc-book"
   },
   {
     "venue": "ryhmateatteri",
@@ -2553,10 +2602,10 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "caisa",
     "venue_label": "Caisa",
-    "title": "Siim Maaten: Aapiskukko / Aabitsa kukk / ABC Book (Maunon aapinen) | Suomen ensi-ilta",
+    "title": "Siim Maaten: Maunon oma Aapinen/Aabitsa kukk/ABC Book",
     "start_time": "2027-02-06T00:00:00+02:00",
     "end_time": "2027-02-06T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/BA29ADB4357F13FF4E57B2B794AFD73B/siim-maaten-aapiskukko-aabitsa-kukk-abc-book-maunon-aapinen-suomen-ensi-ilta"
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/BA29ADB4357F13FF4E57B2B794AFD73B/siim-maaten-maunon-oma-aapinen-aabitsa-kukk-abc-book"
   },
   {
     "venue": "zodiak",
@@ -2680,10 +2729,10 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "caisa",
     "venue_label": "Caisa",
-    "title": "Siim Maaten: Aapiskukko / Aabitsa kukk / ABC Book (Maunon aapinen) | Suomen ensi-ilta",
+    "title": "Siim Maaten: Maunon oma Aapinen/Aabitsa kukk/ABC Book",
     "start_time": "2027-02-07T00:00:00+02:00",
     "end_time": "2027-02-07T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/4AB019D06CBC0C267984FFEB1AA3F386/siim-maaten-aapiskukko-aabitsa-kukk-abc-book-maunon-aapinen-suomen-ensi-ilta"
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/4AB019D06CBC0C267984FFEB1AA3F386/siim-maaten-maunon-oma-aapinen-aabitsa-kukk-abc-book"
   },
   {
     "venue": "caisa",
@@ -2843,6 +2892,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/AD9C562B424DB1F62C1B08D3606A8C99/taidetta-taaperoille"
   },
   {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Nele Tiidelepp:10 ways to dance",
+    "start_time": "2027-02-11T18:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/10-ways-dance"
+  },
+  {
     "venue": "espoonteatteri",
     "venue_label": "& Espoon Teatteri",
     "title": "Doppelgänger / Doppelganger",
@@ -2904,6 +2960,14 @@ window.SCRAPED_EVENTS = [
     "title": "Club act!one",
     "start_time": "2027-02-11T19:00:00+02:00",
     "url": "https://hkt.fi/esitykset/club-actone/"
+  },
+  {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Wishamalii & Friends",
+    "start_time": "2027-02-12T00:00:00+02:00",
+    "end_time": "2027-02-12T23:59:00+02:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/7E837C7F3E0752DAFD42DC51EEB7E29C/wishamalii-friends"
   },
   {
     "venue": "ryhmateatteri",
@@ -2988,6 +3052,13 @@ window.SCRAPED_EVENTS = [
     "title": "Teatteri Venus: Ploro – kärsimyksen esityksiä",
     "start_time": "2027-02-13T00:00:00+02:00",
     "url": "https://kiasma.fi/esitykset/teatteri-venus-ploro-karsimyksen-esityksia/"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Nele Tiidelepp:10 ways to dance",
+    "start_time": "2027-02-13T13:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/10-ways-dance"
   },
   {
     "venue": "kansallisteatteri",
@@ -3292,6 +3363,14 @@ window.SCRAPED_EVENTS = [
     "title": "SEX, WEIGHTS AND INTERVAL TRAINING",
     "start_time": "2027-02-18T19:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/sex-weights-and-interval-training/"
+  },
+  {
+    "venue": "caisa",
+    "venue_label": "Caisa",
+    "title": "Reza Adib & Satu Söderholm: Jotain rajoja / Några gränser / Some Borders / حمرد و ز",
+    "start_time": "2027-02-19T00:00:00+02:00",
+    "end_time": "2027-03-20T23:59:00+02:00",
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/8671A3737F0309ECE8EFCCF6B89A37EA/reza-adib-satu-s-derholm-jotain-rajoja-n-gra-gr-nser-some-borders"
   },
   {
     "venue": "kansallisteatteri",
