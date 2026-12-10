@@ -269,46 +269,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.tekstintalo.fi/tapahtumat/ukrainalaista-sarjakuvaa"
   },
   {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kaksitoista lahjaa Joulupukille",
-    "start_time": "2026-12-09T10:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-09T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
     "venue": "zodiak",
     "venue_label": "Zodiak",
     "title": "Marika Peura:Imperial Stage",
     "start_time": "2026-12-09T17:00:00+00:00",
     "url": "https://zodiak.fi/fi/ohjelmisto/imperial-stage"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-09T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kurtturuusut",
-    "start_time": "2026-12-09T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kurtturuusut/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-09T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "takomo",
@@ -4177,6 +4142,13 @@ window.SCRAPED_EVENTS = [
     "title": "Karolina Ginman:Aftonvandring",
     "start_time": "2027-03-09T17:00:00+00:00",
     "url": "https://zodiak.fi/fi/ohjelmisto/aftonvandring"
+  },
+  {
+    "venue": "espoonteatteri",
+    "venue_label": "& Espoon Teatteri",
+    "title": "Esikaupungin enkelit",
+    "start_time": "2027-03-09T18:30:00+02:00",
+    "url": "https://espoonteatteri.fi/ohjelmisto/esikaupungin-enkelit/"
   },
   {
     "venue": "ryhmateatteri",
@@ -8311,6 +8283,13 @@ window.SCRAPED_EVENTS = [
     "title": "Frozen",
     "start_time": "2027-12-02T18:00:00+02:00",
     "url": "https://hkt.fi/esitykset/frozen/"
+  },
+  {
+    "venue": "universum",
+    "venue_label": "Universum",
+    "title": "Kettutytön paluu",
+    "start_time": "2027-12-02T19:00:00+02:00",
+    "url": "https://universum.fi/events/kettutyton-paluu-2-12/"
   },
   {
     "venue": "hkt",
