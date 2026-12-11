@@ -276,113 +276,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://zodiak.fi/fi/ohjelmisto/imperial-stage"
   },
   {
-    "venue": "universum",
-    "venue_label": "Universum",
-    "title": "Kettutytön paluu",
-    "start_time": "2026-12-09T19:00:00+02:00",
-    "url": "https://universum.fi/events/kettutyton-paluu-9-12/"
-  },
-  {
-    "venue": "stoa",
-    "venue_label": "Stoa",
-    "title": "Opi suomea laulaen VALO-luokille",
-    "start_time": "2026-12-10T00:00:00+02:00",
-    "end_time": "2026-12-10T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/opi-suomea-laulaen-valo-luokille"
-  },
-  {
-    "venue": "stoa",
-    "venue_label": "Stoa",
-    "title": "NUMI: Nuorten Uuden Musiikin Ilta",
-    "start_time": "2026-12-10T00:00:00+02:00",
-    "end_time": "2026-12-10T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/numi-nuorten-uuden-musiikin-ilta"
-  },
-  {
-    "venue": "caisa",
-    "venue_label": "Caisa",
-    "title": "Taidetta taaperoille",
-    "start_time": "2026-12-10T00:00:00+02:00",
-    "end_time": "2026-12-10T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/-1/taidetta-taaperoille"
-  },
-  {
-    "venue": "caisa",
-    "venue_label": "Caisa",
-    "title": "Amanda & Lydia: Traces of Your Skin | Ensi-ilta",
-    "start_time": "2026-12-10T00:00:00+02:00",
-    "end_time": "2026-12-10T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/-1/amanda-lydia-traces-of-your-skin-ensi-ilta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kaksitoista lahjaa Joulupukille",
-    "start_time": "2026-12-10T10:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Taru hohtavasta helmestä",
-    "start_time": "2026-12-10T12:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-10T12:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2026-12-10T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
-  },
-  {
     "venue": "zodiak",
     "venue_label": "Zodiak",
     "title": "Marika Peura:Imperial Stage",
     "start_time": "2026-12-10T17:00:00+00:00",
     "url": "https://zodiak.fi/fi/ohjelmisto/imperial-stage"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Lapin Faarao",
-    "start_time": "2026-12-10T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/lapin-faarao"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2026-12-10T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-10T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "De obehöriga",
-    "start_time": "2026-12-10T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/de-obehoriga/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-10T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "universum",
@@ -2461,6 +2359,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://zodiak.fi/fi/ohjelmisto/casino"
   },
   {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Courtney May Robertson:HUNTER",
+    "start_time": "2027-02-05T17:30:33+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/hunter"
+  },
+  {
     "venue": "espoonteatteri",
     "venue_label": "& Espoon Teatteri",
     "title": "Medusan huone",
@@ -2588,6 +2493,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
   },
   {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Courtney May Robertson:HUNTER",
+    "start_time": "2027-02-06T15:30:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/hunter"
+  },
+  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "Fretti Mercury etsii onnea",
@@ -2676,6 +2588,20 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/E9C4D5F0367DF367DD679817C6EF72C7/shinjuku-boys"
   },
   {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Jana Jacuka:HA",
+    "start_time": "2027-02-09T16:00:19+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/ha"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Luke George:Fell",
+    "start_time": "2027-02-09T17:30:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/fell"
+  },
+  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "alfabet",
@@ -2730,6 +2656,20 @@ window.SCRAPED_EVENTS = [
     "title": "Taru hohtavasta helmestä",
     "start_time": "2027-02-10T12:00:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Jana Jacuka:HA",
+    "start_time": "2027-02-10T16:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/ha"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Luke George:Fell",
+    "start_time": "2027-02-10T18:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/fell"
   },
   {
     "venue": "ryhmateatteri",
@@ -2787,6 +2727,13 @@ window.SCRAPED_EVENTS = [
     "title": "Yhteisöllinen kirjoitushetki / Communal writing session",
     "start_time": "2027-02-11T14:00:00+02:00",
     "url": "https://www.tekstintalo.fi/tapahtumat/yhteisollinen-kirjoitushetki-1102"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Nele Tiidelepp:10 ways to dance",
+    "start_time": "2027-02-11T18:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/10-ways-dance"
   },
   {
     "venue": "espoonteatteri",
@@ -2867,6 +2814,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
   },
   {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Carolina Mendonça:Zones of Resplendence",
+    "start_time": "2027-02-12T16:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/zones-resplendence"
+  },
+  {
     "venue": "tekstintalo",
     "venue_label": "Tekstin Talo",
     "title": "Tekstifestivaali 2027",
@@ -2937,6 +2891,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://kiasma.fi/esitykset/teatteri-venus-ploro-karsimyksen-esityksia/"
   },
   {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Nele Tiidelepp:10 ways to dance",
+    "start_time": "2027-02-13T13:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/10-ways-dance"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Mirdja",
@@ -2998,6 +2959,13 @@ window.SCRAPED_EVENTS = [
     "title": "Doppelgänger / Doppelganger",
     "start_time": "2027-02-13T15:00:00+02:00",
     "url": "https://espoonteatteri.fi/ohjelmisto/doppelganger/"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Carolina Mendonça:Zones of Resplendence",
+    "start_time": "2027-02-13T16:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/zones-resplendence"
   },
   {
     "venue": "hkt",
@@ -4233,6 +4201,13 @@ window.SCRAPED_EVENTS = [
     "title": "Nauravan kulkurin tarina",
     "start_time": "2027-03-10T13:00:00+02:00",
     "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
+  },
+  {
+    "venue": "espoonteatteri",
+    "venue_label": "& Espoon Teatteri",
+    "title": "Esikaupungin enkelit",
+    "start_time": "2027-03-10T18:30:00+02:00",
+    "url": "https://espoonteatteri.fi/ohjelmisto/esikaupungin-enkelit/"
   },
   {
     "venue": "ryhmateatteri",
