@@ -303,7 +303,7 @@ window.SCRAPED_EVENTS = [
     "title": "Puistokatu 4 x Stoa: Tieteen ja toivon klubi & Olavi Uusivirta",
     "start_time": "2026-12-11T00:00:00+02:00",
     "end_time": "2026-12-11T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/9485E1FCBF2D441BB082A20D3597BEF5/puistokatu-4-x-stoa-tieteen-ja-toivon-klubi-olavi-uusivirta"
+    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/puistokatu-4-x-stoa-tieteen-ja-toivon-klubi-olavi-uusivirta"
   },
   {
     "venue": "caisa",
@@ -311,14 +311,7 @@ window.SCRAPED_EVENTS = [
     "title": "Amanda & Lydia: Traces of Your Skin",
     "start_time": "2026-12-11T00:00:00+02:00",
     "end_time": "2026-12-11T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/1B6B327DCA7AE32A28B4398CA341ADA6/amanda-lydia-traces-of-your-skin"
-  },
-  {
-    "venue": "tekstintalo",
-    "venue_label": "Tekstin Talo",
-    "title": "HPC:n runo- ja yhteisöilta",
-    "start_time": "2026-12-11T17:00:00+02:00",
-    "url": "https://www.tekstintalo.fi/tapahtumat/hpc-n-runo-ja-yhteisoilta"
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/-1/amanda-lydia-traces-of-your-skin"
   },
   {
     "venue": "viirus",
@@ -497,13 +490,6 @@ window.SCRAPED_EVENTS = [
     "title": "Club act!one",
     "start_time": "2026-12-12T19:00:00+02:00",
     "url": "https://hkt.fi/esitykset/club-actone/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "no-no",
-    "start_time": "2026-12-12T19:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/no-no-2/"
   },
   {
     "venue": "tekstintalo",
@@ -7376,6 +7362,13 @@ window.SCRAPED_EVENTS = [
     "title": "Zodiak Laboratory:Corinne Mustonen – Vili Aarre – työryhmä",
     "start_time": "2027-05-27T14:00:00+00:00",
     "url": "https://zodiak.fi/fi/ohjelmisto/zodiak-laboratory-corinne-mustonen-vili-aarre-tyoryhma"
+  },
+  {
+    "venue": "tekstintalo",
+    "venue_label": "Tekstin Talo",
+    "title": "Yhteisöllinen kirjoitushetki / Communal writing session",
+    "start_time": "2027-05-27T14:00:00+03:00",
+    "url": "https://www.tekstintalo.fi/tapahtumat/yhteisollinen-kirjoitushetki-2705"
   },
   {
     "venue": "viirus",
