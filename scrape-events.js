@@ -303,7 +303,7 @@ window.SCRAPED_EVENTS = [
     "title": "Valon ja ilon tanssi: Tanssikeitaan joulunäytös",
     "start_time": "2026-12-12T00:00:00+02:00",
     "end_time": "2026-12-12T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/7073961D46BB4A6EE44E39799DBC70AE/valon-ja-ilon-tanssi-tanssikeitaan-joulun-yt-s"
+    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/valon-ja-ilon-tanssi-tanssikeitaan-joulun-yt-s"
   },
   {
     "venue": "stoa",
@@ -311,7 +311,7 @@ window.SCRAPED_EVENTS = [
     "title": "Itäkuskus stand-up -klubi",
     "start_time": "2026-12-12T00:00:00+02:00",
     "end_time": "2026-12-12T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/158E52946E4F63A037F3E6C56DD02125/it-kuskus-stand-up-klubi"
+    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/it-kuskus-stand-up-klubi"
   },
   {
     "venue": "caisa",
@@ -319,14 +319,7 @@ window.SCRAPED_EVENTS = [
     "title": "Amanda & Lydia: Traces of Your Skin",
     "start_time": "2026-12-12T00:00:00+02:00",
     "end_time": "2026-12-12T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/BE29BF2F4806EE00BFD29DAD6D028362/amanda-lydia-traces-of-your-skin"
-  },
-  {
-    "venue": "tekstintalo",
-    "venue_label": "Tekstin Talo",
-    "title": "Olen X (verkkokurssitus 12.9.-12.12. 2026)",
-    "start_time": "2026-12-12T11:00:00+02:00",
-    "url": "https://www.tekstintalo.fi/tapahtumat/olen-x-verkkokurssitus-12-9-12-12-2026-copy4"
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/-1/amanda-lydia-traces-of-your-skin"
   },
   {
     "venue": "hkt",
@@ -369,20 +362,6 @@ window.SCRAPED_EVENTS = [
     "title": "Nauravan kulkurin tarina",
     "start_time": "2026-12-12T13:00:00+02:00",
     "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-12T14:00:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
-  },
-  {
-    "venue": "tekstintalo",
-    "venue_label": "Tekstin Talo",
-    "title": "Helsingfors öppen scen",
-    "start_time": "2026-12-12T18:00:00+02:00",
-    "url": "https://www.tekstintalo.fi/tapahtumat/helsingfors-oppen-scen-1212"
   },
   {
     "venue": "kansallisteatteri",
@@ -7388,6 +7367,13 @@ window.SCRAPED_EVENTS = [
     "title": "OLIVER TWIST",
     "start_time": "2027-06-08T18:00:00+03:00",
     "url": "https://www.ryhmateatteri.fi/ohjelma/oliver-twist/"
+  },
+  {
+    "venue": "tekstintalo",
+    "venue_label": "Tekstin Talo",
+    "title": "Yhteisöllinen kirjoitushetki / Communal writing session",
+    "start_time": "2027-06-10T14:00:00+03:00",
+    "url": "https://www.tekstintalo.fi/tapahtumat/yhteisollinen-kirjoitushetki-1006"
   },
   {
     "venue": "ryhmateatteri",
