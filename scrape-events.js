@@ -3784,6 +3784,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/julia/"
   },
   {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "1984",
+    "start_time": "2027-03-04T19:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/1984/"
+  },
+  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Dash Che | Patriotic Body: Training",
@@ -4185,6 +4192,13 @@ window.SCRAPED_EVENTS = [
     "title": "Onko täällä kuuma?",
     "start_time": "2027-03-10T19:00:00+02:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/onko-taalla-kuuma/"
+  },
+  {
+    "venue": "viirus",
+    "venue_label": "Teater Viirus",
+    "title": "1984",
+    "start_time": "2027-03-10T19:30:00+02:00",
+    "url": "https://viirus.fi/fi/esitykset/1984/"
   },
   {
     "venue": "caisa",
