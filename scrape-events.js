@@ -298,13 +298,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/heavenly-father/"
   },
   {
-    "venue": "tekstintalo",
-    "venue_label": "Tekstin Talo",
-    "title": "Homoiskelmäorkesteri Harhavietti esittää: Keskitalven juhannustanssit",
-    "start_time": "2026-12-13T15:00:00+02:00",
-    "url": "https://www.tekstintalo.fi/tapahtumat/keskitalven-juhannustanssit-2026"
-  },
-  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "Joanna Haartti: Kaksoisolento",
