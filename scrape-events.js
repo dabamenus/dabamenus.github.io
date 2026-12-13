@@ -298,114 +298,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/heavenly-father/"
   },
   {
-    "venue": "stoa",
-    "venue_label": "Stoa",
-    "title": "Valon ja ilon tanssi: Tanssikeitaan joulunäytös",
-    "start_time": "2026-12-12T00:00:00+02:00",
-    "end_time": "2026-12-12T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/valon-ja-ilon-tanssi-tanssikeitaan-joulun-yt-s"
-  },
-  {
-    "venue": "stoa",
-    "venue_label": "Stoa",
-    "title": "Itäkuskus stand-up -klubi",
-    "start_time": "2026-12-12T00:00:00+02:00",
-    "end_time": "2026-12-12T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/it-kuskus-stand-up-klubi"
-  },
-  {
-    "venue": "caisa",
-    "venue_label": "Caisa",
-    "title": "Amanda & Lydia: Traces of Your Skin",
-    "start_time": "2026-12-12T00:00:00+02:00",
-    "end_time": "2026-12-12T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/-1/amanda-lydia-traces-of-your-skin"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Liisa pelimaassa",
-    "start_time": "2026-12-12T12:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/liisa-pelimaassa/"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Toinen tasavalta",
-    "start_time": "2026-12-12T13:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Lady T",
-    "start_time": "2026-12-12T13:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/lady-t-0"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-12T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2026-12-12T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2026-12-12T13:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Taru hohtavasta helmestä",
-    "start_time": "2026-12-12T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
-    "start_time": "2026-12-12T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "När Baba faller i poolen är kl. 23.47",
-    "start_time": "2026-12-12T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nar-baba-faller-i-poolen-ar-kl-23-47/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Kotijoukot",
-    "start_time": "2026-12-12T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Nauravan kulkurin tarina",
-    "start_time": "2026-12-12T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Club act!one",
-    "start_time": "2026-12-12T19:00:00+02:00",
-    "url": "https://hkt.fi/esitykset/club-actone/"
-  },
-  {
     "venue": "tekstintalo",
     "venue_label": "Tekstin Talo",
     "title": "Homoiskelmäorkesteri Harhavietti esittää: Keskitalven juhannustanssit",
@@ -4277,6 +4169,13 @@ window.SCRAPED_EVENTS = [
     "title": "Karolina Ginman:Aftonvandring",
     "start_time": "2027-03-12T17:00:00+00:00",
     "url": "https://zodiak.fi/fi/ohjelmisto/aftonvandring"
+  },
+  {
+    "venue": "espoonteatteri",
+    "venue_label": "& Espoon Teatteri",
+    "title": "Al-Sirah Al-Hilaliyyah – Bani Hilal -eepos",
+    "start_time": "2027-03-12T18:30:00+02:00",
+    "url": "https://espoonteatteri.fi/ohjelmisto/al-sirah-al-hilaliyyah/"
   },
   {
     "venue": "kansallisteatteri",
