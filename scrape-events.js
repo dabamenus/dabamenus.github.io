@@ -916,6 +916,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/kettutyton-paluu-12-1/"
   },
   {
+    "venue": "tekstintalo",
+    "venue_label": "Tekstin Talo",
+    "title": "Itsenäisen tekemisen kuvataideryhmä",
+    "start_time": "2027-01-13T13:00:00+02:00",
+    "url": "https://www.tekstintalo.fi/tapahtumat/itsenaisen-tekemisen-kuvataideryhma"
+  },
+  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "Kahvilla kirjailijan kanssa",
@@ -1142,6 +1149,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
   },
   {
+    "venue": "tekstintalo",
+    "venue_label": "Tekstin Talo",
+    "title": "Luonto minussa - Ekspressiivisen maalauksen ja piirustuksen intensiivikurssi",
+    "start_time": "2027-01-18T10:00:00+02:00",
+    "url": "https://www.tekstintalo.fi/tapahtumat/luonto-minussa"
+  },
+  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Kärpäset",
@@ -1183,6 +1197,13 @@ window.SCRAPED_EVENTS = [
     "title": "Keskiviikon kulissikierros",
     "start_time": "2027-01-20T16:30:00+02:00",
     "url": ""
+  },
+  {
+    "venue": "tekstintalo",
+    "venue_label": "Tekstin Talo",
+    "title": "Filosofinen lukupiiri: Valtio",
+    "start_time": "2027-01-20T18:00:00+02:00",
+    "url": "https://www.tekstintalo.fi/tapahtumat/filosofinen-lukupiiri-valtio"
   },
   {
     "venue": "espoonteatteri",
@@ -1845,6 +1866,13 @@ window.SCRAPED_EVENTS = [
     "url": ""
   },
   {
+    "venue": "tekstintalo",
+    "venue_label": "Tekstin Talo",
+    "title": "Kirjallisuuspiiri",
+    "start_time": "2027-02-03T18:00:00+02:00",
+    "url": "https://www.tekstintalo.fi/tapahtumat/kirjallisuuspiiri"
+  },
+  {
     "venue": "espoonteatteri",
     "venue_label": "& Espoon Teatteri",
     "title": "Tavallisuuden aave",
@@ -2043,6 +2071,13 @@ window.SCRAPED_EVENTS = [
     "start_time": "2027-02-06T00:00:00+02:00",
     "end_time": "2027-02-06T23:59:00+02:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/BA29ADB4357F13FF4E57B2B794AFD73B/siim-maaten-maunon-oma-aapinen-aabitsa-kukk-abc-book"
+  },
+  {
+    "venue": "tekstintalo",
+    "venue_label": "Tekstin Talo",
+    "title": "Asiantuntijan neuvottelutaidot",
+    "start_time": "2027-02-06T10:00:00+02:00",
+    "url": "https://www.tekstintalo.fi/tapahtumat/asiantuntijan-neuvottelutaidot"
   },
   {
     "venue": "zodiak",
@@ -7066,13 +7101,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/32FAE44A7507C0C76A7D797097671A46/taidetta-taaperoille"
   },
   {
-    "venue": "tekstintalo",
-    "venue_label": "Tekstin Talo",
-    "title": "Yhteisöllinen kirjoitushetki / Communal writing session",
-    "start_time": "2027-05-27T14:00:00+03:00",
-    "url": "https://www.tekstintalo.fi/tapahtumat/yhteisollinen-kirjoitushetki-2705"
-  },
-  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "NEST",
@@ -7127,13 +7155,6 @@ window.SCRAPED_EVENTS = [
     "title": "OLIVER TWIST",
     "start_time": "2027-06-08T18:00:00+03:00",
     "url": "https://www.ryhmateatteri.fi/ohjelma/oliver-twist/"
-  },
-  {
-    "venue": "tekstintalo",
-    "venue_label": "Tekstin Talo",
-    "title": "Yhteisöllinen kirjoitushetki / Communal writing session",
-    "start_time": "2027-06-10T14:00:00+03:00",
-    "url": "https://www.tekstintalo.fi/tapahtumat/yhteisollinen-kirjoitushetki-1006"
   },
   {
     "venue": "ryhmateatteri",
