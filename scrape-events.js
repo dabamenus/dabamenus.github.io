@@ -328,13 +328,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://teatteritakomo.fi/ohjelmisto/joanna-haartti-viiksi-instituutti-kaksoisolento/"
   },
   {
-    "venue": "svenska",
-    "venue_label": "Svenska Teatern",
-    "title": "Blaue Frau palkkaa",
-    "start_time": "2026-12-16T19:00:00+02:00",
-    "url": "https://svenskateatern.fi/fi/ohjelmisto/blaue-frau-palkkaa/"
-  },
-  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "no-no",
