@@ -247,7 +247,7 @@ window.SCRAPED_EVENTS = [
     "title": "Kekäläinen & Company: Hysteria Mundi – Improvisations on Global Politics",
     "start_time": "2026-12-16T00:00:00+02:00",
     "end_time": "2026-12-16T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/2CE11A22DAB8BF5AF3E52A2675622F63/kek-l-inen-company-hysteria-mundi-improvisations-on-global-politics"
+    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/kek-l-inen-company-hysteria-mundi-improvisations-on-global-politics"
   },
   {
     "venue": "caisa",
@@ -255,7 +255,7 @@ window.SCRAPED_EVENTS = [
     "title": "Amanda & Lydia: Traces of Your Skin",
     "start_time": "2026-12-16T00:00:00+02:00",
     "end_time": "2026-12-16T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/402CD109843364B85EB811BBADA7E510/amanda-lydia-traces-of-your-skin"
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/-1/amanda-lydia-traces-of-your-skin"
   },
   {
     "venue": "hkt",
@@ -279,11 +279,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/heavenly-father/"
   },
   {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
+    "title": "Lady T",
     "start_time": "2026-12-16T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
+    "url": "https://www.kansallisteatteri.fi/esitys/lady-t-0"
   },
   {
     "venue": "kansallisteatteri",
@@ -291,13 +291,6 @@ window.SCRAPED_EVENTS = [
     "title": "Toinen tasavalta",
     "start_time": "2026-12-16T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Lady T",
-    "start_time": "2026-12-16T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/lady-t-0"
   },
   {
     "venue": "hkt",
@@ -402,16 +395,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
+    "title": "Viidakon villit naiset",
     "start_time": "2026-12-17T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
+    "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Viidakon villit naiset",
+    "title": "Mirdja",
     "start_time": "2026-12-17T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
+    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
     "venue": "hkt",
@@ -452,16 +445,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
+    "title": "Taru hohtavasta helmestä",
     "start_time": "2026-12-18T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
+    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Taru hohtavasta helmestä",
+    "title": "Mirdja",
     "start_time": "2026-12-18T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
     "venue": "hkt",
@@ -517,16 +510,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
+    "title": "Taru hohtavasta helmestä",
     "start_time": "2026-12-19T13:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
+    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Taru hohtavasta helmestä",
+    "title": "Mirdja",
     "start_time": "2026-12-19T13:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
     "venue": "hkt",
@@ -573,16 +566,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Viidakon villit naiset",
+    "title": "Lopetus",
     "start_time": "2026-12-19T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
+    "url": "https://www.kansallisteatteri.fi/esitys/lopetus"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Lopetus",
+    "title": "Viidakon villit naiset",
     "start_time": "2026-12-19T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/lopetus"
+    "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
   },
   {
     "venue": "hkt",
@@ -777,16 +770,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Viidakon villit naiset",
+    "title": "Mirdja",
     "start_time": "2027-01-05T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
+    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
+    "title": "Viidakon villit naiset",
     "start_time": "2027-01-05T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
+    "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
   },
   {
     "venue": "hkt",
@@ -798,16 +791,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Lady T",
+    "title": "Toinen tasavalta",
     "start_time": "2027-01-08T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/lady-t-0"
+    "url": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Toinen tasavalta",
+    "title": "Lady T",
     "start_time": "2027-01-08T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta"
+    "url": "https://www.kansallisteatteri.fi/esitys/lady-t-0"
   },
   {
     "venue": "hkt",
@@ -890,6 +883,13 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
+    "title": "Maa, jota ei ole",
+    "start_time": "2027-01-12T18:30:00+02:00",
+    "url": "https://www.kansallisteatteri.fi/esitys/maa-jota-ei-ole"
+  },
+  {
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
     "title": "Mirdja",
     "start_time": "2027-01-12T18:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
@@ -937,6 +937,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://espoonteatteri.fi/ohjelmisto/medusan-huone/"
   },
   {
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
+    "title": "Maa, jota ei ole",
+    "start_time": "2027-01-13T18:30:00+02:00",
+    "url": "https://www.kansallisteatteri.fi/esitys/maa-jota-ei-ole"
+  },
+  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "&amp; Julia",
@@ -964,6 +971,13 @@ window.SCRAPED_EVENTS = [
     "title": "Järjen hedelmät",
     "start_time": "2027-01-14T18:30:00+02:00",
     "url": "https://espoonteatteri.fi/ohjelmisto/jarjen-hedelmat/"
+  },
+  {
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
+    "title": "Maa, jota ei ole",
+    "start_time": "2027-01-14T18:30:00+02:00",
+    "url": "https://www.kansallisteatteri.fi/esitys/maa-jota-ei-ole"
   },
   {
     "venue": "hkt",
@@ -1081,16 +1095,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
+    "title": "Taru hohtavasta helmestä",
     "start_time": "2027-01-16T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
+    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Taru hohtavasta helmestä",
+    "title": "Mirdja",
     "start_time": "2027-01-16T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
     "venue": "hkt",
@@ -1155,6 +1169,13 @@ window.SCRAPED_EVENTS = [
     "title": "Järjen hedelmät",
     "start_time": "2027-01-19T18:30:00+02:00",
     "url": "https://espoonteatteri.fi/ohjelmisto/jarjen-hedelmat/"
+  },
+  {
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
+    "title": "Stinako - Kahden omaleimaisen lauluntekijän ilta",
+    "start_time": "2027-01-19T18:30:00+02:00",
+    "url": "https://www.kansallisteatteri.fi/esitys/stinako-kahden-omaleimaisen-lauluntekijan-ilta"
   },
   {
     "venue": "hkt",
@@ -1583,16 +1604,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Kärpäset",
+    "title": "Mirdja",
     "start_time": "2027-01-29T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/karpaset"
+    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
+    "title": "Kärpäset",
     "start_time": "2027-01-29T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
+    "url": "https://www.kansallisteatteri.fi/esitys/karpaset"
   },
   {
     "venue": "hkt",
@@ -1633,16 +1654,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
+    "title": "Taru hohtavasta helmestä",
     "start_time": "2027-01-30T13:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
+    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Taru hohtavasta helmestä",
+    "title": "Mirdja",
     "start_time": "2027-01-30T13:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
     "venue": "hkt",
@@ -1749,6 +1770,13 @@ window.SCRAPED_EVENTS = [
     "start_time": "2027-02-01T00:00:00+02:00",
     "end_time": "2027-02-01T23:59:00+02:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/12B9BD5824AF719D83208A4FACB7F27D/tanssi-ja-leikki"
+  },
+  {
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
+    "title": "Stinako - Kahden omaleimaisen lauluntekijän ilta",
+    "start_time": "2027-02-01T18:30:00+02:00",
+    "url": "https://www.kansallisteatteri.fi/esitys/stinako-kahden-omaleimaisen-lauluntekijan-ilta"
   },
   {
     "venue": "hkt",
@@ -1990,16 +2018,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Jukka Lindström ‒ Vallaton tasavalta",
+    "title": "Taru hohtavasta helmestä",
     "start_time": "2027-02-05T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
+    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Taru hohtavasta helmestä",
+    "title": "Jukka Lindström ‒ Vallaton tasavalta",
     "start_time": "2027-02-05T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
   },
   {
     "venue": "hkt",
@@ -2138,16 +2166,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Toinen tasavalta",
+    "title": "Jukka Lindström ‒ Vallaton tasavalta",
     "start_time": "2027-02-06T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta"
+    "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Jukka Lindström ‒ Vallaton tasavalta",
+    "title": "Toinen tasavalta",
     "start_time": "2027-02-06T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
+    "url": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta"
   },
   {
     "venue": "hkt",
@@ -2466,16 +2494,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Jukka Lindström ‒ Vallaton tasavalta",
+    "title": "Timo Tuominen: Rendez-vous avec Brel",
     "start_time": "2027-02-12T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
+    "url": "https://www.kansallisteatteri.fi/esitys/timo-tuominen-rendez-vous-avec-brel"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Timo Tuominen: Rendez-vous avec Brel",
+    "title": "Jukka Lindström ‒ Vallaton tasavalta",
     "start_time": "2027-02-12T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/timo-tuominen-rendez-vous-avec-brel"
+    "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
   },
   {
     "venue": "hkt",
@@ -2864,16 +2892,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Starman",
+    "title": "Mirdja",
     "start_time": "2027-02-19T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/starman"
+    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
+    "title": "Starman",
     "start_time": "2027-02-19T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
+    "url": "https://www.kansallisteatteri.fi/esitys/starman"
   },
   {
     "venue": "hkt",
@@ -3104,16 +3132,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Viidakon villit naiset",
+    "title": "Mirdja",
     "start_time": "2027-02-24T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
+    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
+    "title": "Viidakon villit naiset",
     "start_time": "2027-02-24T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
+    "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
   },
   {
     "venue": "hkt",
@@ -3216,16 +3244,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Taru hohtavasta helmestä",
+    "title": "Mirdja",
     "start_time": "2027-02-26T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
+    "title": "Taru hohtavasta helmestä",
     "start_time": "2027-02-26T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
+    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
   },
   {
     "venue": "hkt",
@@ -3251,16 +3279,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Taru hohtavasta helmestä",
+    "title": "Lady T",
     "start_time": "2027-02-27T13:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/lady-t-0"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Lady T",
+    "title": "Taru hohtavasta helmestä",
     "start_time": "2027-02-27T13:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/lady-t-0"
+    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
   },
   {
     "venue": "hkt",
@@ -3380,16 +3408,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Seitsemän veljestä",
+    "title": "Hilma af Klint – Näkymättömästä näkyväksi",
     "start_time": "2027-03-02T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Hilma af Klint – Näkymättömästä näkyväksi",
+    "title": "Seitsemän veljestä",
     "start_time": "2027-03-02T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
+    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
     "venue": "hkt",
@@ -3623,16 +3651,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Seitsemän veljestä",
+    "title": "Hilma af Klint – Näkymättömästä näkyväksi",
     "start_time": "2027-03-06T13:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Hilma af Klint – Näkymättömästä näkyväksi",
+    "title": "Seitsemän veljestä",
     "start_time": "2027-03-06T13:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
+    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
     "venue": "hkt",
@@ -3686,16 +3714,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
+    "title": "Viidakon villit naiset",
     "start_time": "2027-03-06T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
+    "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Viidakon villit naiset",
+    "title": "Mirdja",
     "start_time": "2027-03-06T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset"
+    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
     "venue": "hkt",
@@ -3898,16 +3926,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Hilma af Klint – Näkymättömästä näkyväksi",
+    "title": "Seitsemän veljestä",
     "start_time": "2027-03-10T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
+    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Seitsemän veljestä",
+    "title": "Hilma af Klint – Näkymättömästä näkyväksi",
     "start_time": "2027-03-10T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
   },
   {
     "venue": "hkt",
@@ -4117,9 +4145,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Taru hohtavasta helmestä",
+    "title": "EX",
     "start_time": "2027-03-13T13:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
     "venue": "kansallisteatteri",
@@ -4131,9 +4159,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "EX",
+    "title": "Taru hohtavasta helmestä",
     "start_time": "2027-03-13T13:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ex"
+    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
   },
   {
     "venue": "hkt",
@@ -4449,9 +4477,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Nämä juhlat jatkuvat vielä",
+    "title": "Starman",
     "start_time": "2027-03-19T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/nama-juhlat-jatkuvat-viela"
+    "url": "https://www.kansallisteatteri.fi/esitys/starman"
   },
   {
     "venue": "kansallisteatteri",
@@ -4463,9 +4491,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Starman",
+    "title": "Nämä juhlat jatkuvat vielä",
     "start_time": "2027-03-19T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/starman"
+    "url": "https://www.kansallisteatteri.fi/esitys/nama-juhlat-jatkuvat-viela"
   },
   {
     "venue": "hkt",
@@ -4540,16 +4568,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Hilma af Klint – Näkymättömästä näkyväksi",
+    "title": "Seitsemän veljestä",
     "start_time": "2027-03-20T13:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Kimberly-kimalaisen lento",
-    "start_time": "2027-03-20T13:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/kimberly-kimalaisen-lento"
+    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
     "venue": "kansallisteatteri",
@@ -4561,9 +4582,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Seitsemän veljestä",
+    "title": "Kimberly-kimalaisen lento",
     "start_time": "2027-03-20T13:00:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/kimberly-kimalaisen-lento"
+  },
+  {
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
+    "title": "Hilma af Klint – Näkymättömästä näkyväksi",
+    "start_time": "2027-03-20T13:00:00+02:00",
+    "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
   },
   {
     "venue": "hkt",
@@ -4662,6 +4690,13 @@ window.SCRAPED_EVENTS = [
     "title": "Balladeja ja hävyttömyyksiä",
     "start_time": "2027-03-20T19:00:00+02:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/balladeja-ja-havyttomyyksia/"
+  },
+  {
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
+    "title": "Boogie Room VOL. 1",
+    "start_time": "2027-03-20T21:00:00+02:00",
+    "url": "https://www.kansallisteatteri.fi/esitys/boogie-room-vol-1"
   },
   {
     "venue": "hkt",
@@ -4839,9 +4874,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "EX",
+    "title": "Seitsemän veljestä",
     "start_time": "2027-03-31T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ex"
+    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
     "venue": "kansallisteatteri",
@@ -4853,9 +4888,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Seitsemän veljestä",
+    "title": "EX",
     "start_time": "2027-03-31T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
     "venue": "hkt",
@@ -4931,16 +4966,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "EX",
+    "title": "Seitsemän veljestä",
     "start_time": "2027-04-02T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ex"
+    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Seitsemän veljestä",
+    "title": "EX",
     "start_time": "2027-04-02T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
     "venue": "hkt",
@@ -5015,6 +5050,13 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
+    "title": "Nämä juhlat jatkuvat vielä",
+    "start_time": "2027-04-03T18:30:00+03:00",
+    "url": "https://www.kansallisteatteri.fi/esitys/nama-juhlat-jatkuvat-viela"
+  },
+  {
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
     "title": "Taru hohtavasta helmestä",
     "start_time": "2027-04-03T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
@@ -5025,13 +5067,6 @@ window.SCRAPED_EVENTS = [
     "title": "EX",
     "start_time": "2027-04-03T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Nämä juhlat jatkuvat vielä",
-    "start_time": "2027-04-03T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/nama-juhlat-jatkuvat-viela"
   },
   {
     "venue": "hkt",
@@ -5086,13 +5121,6 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "EX",
-    "start_time": "2027-04-05T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ex"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
     "title": "Seitsemän veljestä",
     "start_time": "2027-04-05T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
@@ -5103,6 +5131,13 @@ window.SCRAPED_EVENTS = [
     "title": "Jukka Lindström ‒ Vallaton tasavalta",
     "start_time": "2027-04-05T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
+  },
+  {
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
+    "title": "EX",
+    "start_time": "2027-04-05T18:30:00+03:00",
+    "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
     "venue": "universum",
@@ -5242,9 +5277,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Seitsemän veljestä",
+    "title": "EX",
     "start_time": "2027-04-08T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
     "venue": "kansallisteatteri",
@@ -5256,9 +5291,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "EX",
+    "title": "Seitsemän veljestä",
     "start_time": "2027-04-08T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ex"
+    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
     "venue": "hkt",
@@ -5319,16 +5354,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "EX",
+    "title": "Seitsemän veljestä",
     "start_time": "2027-04-09T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ex"
+    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Seitsemän veljestä",
+    "title": "EX",
     "start_time": "2027-04-09T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
     "venue": "svenska",
@@ -5354,9 +5389,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Nämä juhlat jatkuvat vielä",
+    "title": "Kimberly-kimalaisen lento",
     "start_time": "2027-04-10T13:00:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/nama-juhlat-jatkuvat-viela"
+    "url": "https://www.kansallisteatteri.fi/esitys/kimberly-kimalaisen-lento"
   },
   {
     "venue": "kansallisteatteri",
@@ -5368,9 +5403,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Kimberly-kimalaisen lento",
+    "title": "Nämä juhlat jatkuvat vielä",
     "start_time": "2027-04-10T13:00:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/kimberly-kimalaisen-lento"
+    "url": "https://www.kansallisteatteri.fi/esitys/nama-juhlat-jatkuvat-viela"
   },
   {
     "venue": "hkt",
@@ -5396,6 +5431,13 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
+    "title": "Hilma af Klint – Näkymättömästä näkyväksi",
+    "start_time": "2027-04-10T18:30:00+03:00",
+    "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
+  },
+  {
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
     "title": "Seitsemän veljestä",
     "start_time": "2027-04-10T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
@@ -5406,13 +5448,6 @@ window.SCRAPED_EVENTS = [
     "title": "EX",
     "start_time": "2027-04-10T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Hilma af Klint – Näkymättömästä näkyväksi",
-    "start_time": "2027-04-10T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
   },
   {
     "venue": "hkt",
@@ -5552,16 +5587,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Seitsemän veljestä",
+    "title": "EX",
     "start_time": "2027-04-14T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "EX",
+    "title": "Seitsemän veljestä",
     "start_time": "2027-04-14T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ex"
+    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
     "venue": "hkt",
@@ -5658,16 +5693,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Hilma af Klint – Näkymättömästä näkyväksi",
+    "title": "EX",
     "start_time": "2027-04-16T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
+    "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "EX",
+    "title": "Hilma af Klint – Näkymättömästä näkyväksi",
     "start_time": "2027-04-16T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ex"
+    "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
   },
   {
     "venue": "kansallisteatteri",
@@ -5756,13 +5791,6 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "EX",
-    "start_time": "2027-04-17T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ex"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
     "title": "Jukka Lindström ‒ Vallaton tasavalta",
     "start_time": "2027-04-17T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
@@ -5773,6 +5801,13 @@ window.SCRAPED_EVENTS = [
     "title": "Hilma af Klint – Näkymättömästä näkyväksi",
     "start_time": "2027-04-17T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
+  },
+  {
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
+    "title": "EX",
+    "start_time": "2027-04-17T18:30:00+03:00",
+    "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
     "venue": "hkt",
@@ -5884,13 +5919,6 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "EX",
-    "start_time": "2027-04-20T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ex"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
     "title": "Lapin Faarao",
     "start_time": "2027-04-20T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/lapin-faarao"
@@ -5901,6 +5929,13 @@ window.SCRAPED_EVENTS = [
     "title": "Hilma af Klint – Näkymättömästä näkyväksi",
     "start_time": "2027-04-20T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
+  },
+  {
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
+    "title": "EX",
+    "start_time": "2027-04-20T18:30:00+03:00",
+    "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
     "venue": "hkt",
@@ -5975,16 +6010,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "EX",
+    "title": "Seitsemän veljestä",
     "start_time": "2027-04-21T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ex"
+    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Seitsemän veljestä",
+    "title": "EX",
     "start_time": "2027-04-21T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
     "venue": "svenska",
@@ -6123,16 +6158,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Taru hohtavasta helmestä",
+    "title": "Mirdja",
     "start_time": "2027-04-24T13:00:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
+    "title": "Taru hohtavasta helmestä",
     "start_time": "2027-04-24T13:00:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
+    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
   },
   {
     "venue": "hkt",
@@ -6158,16 +6193,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "EX",
+    "title": "Seitsemän veljestä",
     "start_time": "2027-04-24T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ex"
+    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Seitsemän veljestä",
+    "title": "EX",
     "start_time": "2027-04-24T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
     "venue": "kansallisteatteri",
@@ -6314,9 +6349,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "EX",
+    "title": "Ihmismetsä",
     "start_time": "2027-04-28T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ex"
+    "url": "https://www.kansallisteatteri.fi/esitys/ihmismetsa"
   },
   {
     "venue": "kansallisteatteri",
@@ -6328,9 +6363,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Ihmismetsä",
+    "title": "EX",
     "start_time": "2027-04-28T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ihmismetsa"
+    "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
     "venue": "universum",
@@ -6350,9 +6385,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "EX",
+    "title": "Hilma af Klint – Näkymättömästä näkyväksi",
     "start_time": "2027-04-29T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ex"
+    "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
   },
   {
     "venue": "kansallisteatteri",
@@ -6364,9 +6399,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Hilma af Klint – Näkymättömästä näkyväksi",
+    "title": "EX",
     "start_time": "2027-04-29T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/hilma-af-klint-nakymattomasta-nakyvaksi"
+    "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
     "venue": "hkt",
@@ -6499,13 +6534,6 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Seitsemän veljestä",
-    "start_time": "2027-05-05T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
     "title": "EX",
     "start_time": "2027-05-05T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
@@ -6516,6 +6544,13 @@ window.SCRAPED_EVENTS = [
     "title": "Ihmismetsä",
     "start_time": "2027-05-05T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/ihmismetsa"
+  },
+  {
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
+    "title": "Seitsemän veljestä",
+    "start_time": "2027-05-05T18:30:00+03:00",
+    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
     "venue": "hkt",
@@ -6583,13 +6618,6 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Ihmismetsä",
-    "start_time": "2027-05-08T13:00:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ihmismetsa"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
     "title": "Seitsemän veljestä",
     "start_time": "2027-05-08T13:00:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
@@ -6600,6 +6628,13 @@ window.SCRAPED_EVENTS = [
     "title": "EX",
     "start_time": "2027-05-08T13:00:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
+  },
+  {
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
+    "title": "Ihmismetsä",
+    "start_time": "2027-05-08T13:00:00+03:00",
+    "url": "https://www.kansallisteatteri.fi/esitys/ihmismetsa"
   },
   {
     "venue": "hkt",
@@ -6618,16 +6653,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Taru hohtavasta helmestä",
+    "title": "Mirdja",
     "start_time": "2027-05-08T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
+    "title": "Taru hohtavasta helmestä",
     "start_time": "2027-05-08T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
+    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
   },
   {
     "venue": "hkt",
@@ -6690,13 +6725,6 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Itku ja kusi – The madwoman in the attic",
-    "start_time": "2027-05-11T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/itku-ja-kusi-madwoman-attic"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
     "title": "EX",
     "start_time": "2027-05-11T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/ex"
@@ -6707,6 +6735,13 @@ window.SCRAPED_EVENTS = [
     "title": "Seitsemän veljestä",
     "start_time": "2027-05-11T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+  },
+  {
+    "venue": "kansallisteatteri",
+    "venue_label": "Kansallisteatteri",
+    "title": "Itku ja kusi – The madwoman in the attic",
+    "start_time": "2027-05-11T18:30:00+03:00",
+    "url": "https://www.kansallisteatteri.fi/esitys/itku-ja-kusi-madwoman-attic"
   },
   {
     "venue": "zodiak",
@@ -6725,9 +6760,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Seitsemän veljestä",
+    "title": "Puhutaan Richardista",
     "start_time": "2027-05-12T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/puhutaan-richardista"
   },
   {
     "venue": "kansallisteatteri",
@@ -6739,16 +6774,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "EX",
+    "title": "Seitsemän veljestä",
     "start_time": "2027-05-12T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/ex"
+    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Puhutaan Richardista",
+    "title": "EX",
     "start_time": "2027-05-12T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/puhutaan-richardista"
+    "url": "https://www.kansallisteatteri.fi/esitys/ex"
   },
   {
     "venue": "caisa",
@@ -6768,16 +6803,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Seitsemän veljestä",
+    "title": "Puhutaan Richardista",
     "start_time": "2027-05-13T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+    "url": "https://www.kansallisteatteri.fi/esitys/puhutaan-richardista"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Puhutaan Richardista",
+    "title": "Seitsemän veljestä",
     "start_time": "2027-05-13T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/puhutaan-richardista"
+    "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
     "venue": "svenska",
@@ -6882,16 +6917,16 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Itku ja kusi – The madwoman in the attic",
+    "title": "Puhutaan Richardista",
     "start_time": "2027-05-18T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/itku-ja-kusi-madwoman-attic"
+    "url": "https://www.kansallisteatteri.fi/esitys/puhutaan-richardista"
   },
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "Puhutaan Richardista",
+    "title": "Itku ja kusi – The madwoman in the attic",
     "start_time": "2027-05-18T18:30:00+03:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/puhutaan-richardista"
+    "url": "https://www.kansallisteatteri.fi/esitys/itku-ja-kusi-madwoman-attic"
   },
   {
     "venue": "universum",
