@@ -242,34 +242,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/heavenly-father/"
   },
   {
-    "venue": "stoa",
-    "venue_label": "Stoa",
-    "title": "Kekäläinen & Company: Hysteria Mundi – Improvisations on Global Politics",
-    "start_time": "2026-12-16T00:00:00+02:00",
-    "end_time": "2026-12-16T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/kek-l-inen-company-hysteria-mundi-improvisations-on-global-politics"
-  },
-  {
-    "venue": "caisa",
-    "venue_label": "Caisa",
-    "title": "Amanda & Lydia: Traces of Your Skin",
-    "start_time": "2026-12-16T00:00:00+02:00",
-    "end_time": "2026-12-16T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/-1/amanda-lydia-traces-of-your-skin"
-  },
-  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "Kaksitoista lahjaa Joulupukille",
     "start_time": "2026-12-16T10:00:00+02:00",
     "url": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Keskiviikon kulissikierros",
-    "start_time": "2026-12-16T16:30:00+02:00",
-    "url": ""
   },
   {
     "venue": "viirus",
