@@ -288,23 +288,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "tekstintalo",
     "venue_label": "Tekstin Talo",
-    "title": "Kulttuuripolitiikan tutkimuksen vuosikirjan julkistustilaisuus",
-    "start_time": "2026-12-17T17:00:00+02:00",
-    "url": "https://www.tekstintalo.fi/tapahtumat/kulttuuripolitiikan-tutkimuksen-vuosikirjan-julkistustilaisuus"
-  },
-  {
-    "venue": "tekstintalo",
-    "venue_label": "Tekstin Talo",
     "title": "Elina Kauppilan Vasenkumous-leffaklubi: Naza",
     "start_time": "2026-12-17T18:00:00+02:00",
     "url": "https://www.tekstintalo.fi/tapahtumat/elina-kauppilan-vasenkumous-leffaklubi-naza"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-17T18:30:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
   },
   {
     "venue": "kansallisteatteri",
@@ -4791,6 +4777,13 @@ window.SCRAPED_EVENTS = [
     "start_time": "2027-03-30T00:00:00+03:00",
     "end_time": "2027-03-30T23:59:00+03:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/51B97BFB9B8955FC50698D4BC85ECCA2/taidetta-taaperoille"
+  },
+  {
+    "venue": "tekstintalo",
+    "venue_label": "Tekstin Talo",
+    "title": "Löytöretki itseen – luovuutta ja läsnäoloa",
+    "start_time": "2027-03-30T17:30:00+03:00",
+    "url": "https://www.tekstintalo.fi/tapahtumat/loytoretki-itseen-luovuutta-ja-lasnaoloa"
   },
   {
     "venue": "kansallisteatteri",
