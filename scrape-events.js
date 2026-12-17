@@ -269,7 +269,7 @@ window.SCRAPED_EVENTS = [
     "title": "Amanda & Lydia: Traces of Your Skin",
     "start_time": "2026-12-17T00:00:00+02:00",
     "end_time": "2026-12-17T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/76C7BC592B7FB49BB9824EBF2BF116F4/amanda-lydia-traces-of-your-skin"
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/-1/amanda-lydia-traces-of-your-skin"
   },
   {
     "venue": "hkt",
@@ -284,13 +284,6 @@ window.SCRAPED_EVENTS = [
     "title": "Kotijoukot",
     "start_time": "2026-12-17T13:00:00+02:00",
     "url": "https://hkt.fi/esitykset/kotijoukot/"
-  },
-  {
-    "venue": "tekstintalo",
-    "venue_label": "Tekstin Talo",
-    "title": "Elina Kauppilan Vasenkumous-leffaklubi: Naza",
-    "start_time": "2026-12-17T18:00:00+02:00",
-    "url": "https://www.tekstintalo.fi/tapahtumat/elina-kauppilan-vasenkumous-leffaklubi-naza"
   },
   {
     "venue": "kansallisteatteri",
@@ -4890,6 +4883,13 @@ window.SCRAPED_EVENTS = [
     "title": "Seitsemän veljestä",
     "start_time": "2027-04-01T12:00:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
+  },
+  {
+    "venue": "tekstintalo",
+    "venue_label": "Tekstin Talo",
+    "title": "Dialoginen vuorovaikutus ihmissuhteissa ja yhteisöissä",
+    "start_time": "2027-04-01T17:30:00+03:00",
+    "url": "https://www.tekstintalo.fi/tapahtumat/dialoginen-vuorovaikutus-ihmissuhteissa-ja-yhteisoissa"
   },
   {
     "venue": "viirus",
