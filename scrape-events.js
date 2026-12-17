@@ -1453,6 +1453,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.tekstintalo.fi/tapahtumat/yhteisollinen-kirjoitushetki-2801"
   },
   {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Zodiak Laboratory:Johannes Purovaara",
+    "start_time": "2027-01-28T15:00:41+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/zodiak-laboratory-johannes-purovaara"
+  },
+  {
     "venue": "tekstintalo",
     "venue_label": "Tekstin Talo",
     "title": "Kuvituskurssi 1. ryhmä",
@@ -1507,6 +1514,13 @@ window.SCRAPED_EVENTS = [
     "title": "Kuvituskurssi 2. ryhmä",
     "start_time": "2027-01-28T19:00:00+02:00",
     "url": "https://www.tekstintalo.fi/tapahtumat/kuvituskurssi-ryhma2"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Zodiak Laboratory:Johannes Purovaara",
+    "start_time": "2027-01-29T15:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/zodiak-laboratory-johannes-purovaara"
   },
   {
     "venue": "espoonteatteri",
@@ -1758,6 +1772,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/julia/"
   },
   {
+    "venue": "takomo",
+    "venue_label": "Teatteri Takomo",
+    "title": "Writing of Disaster",
+    "start_time": "2027-02-02T19:00:00+02:00",
+    "url": "https://teatteritakomo.fi/ohjelmisto/writing-of-disaster/"
+  },
+  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Siim Maaten: Maunon oma Aapinen/Aabitsa kukk/ABC Book",
@@ -1820,6 +1841,13 @@ window.SCRAPED_EVENTS = [
     "title": "&amp; Julia",
     "start_time": "2027-02-03T18:30:00+02:00",
     "url": "https://hkt.fi/esitykset/julia/"
+  },
+  {
+    "venue": "takomo",
+    "venue_label": "Teatteri Takomo",
+    "title": "Writing of Disaster",
+    "start_time": "2027-02-03T19:00:00+02:00",
+    "url": "https://teatteritakomo.fi/ohjelmisto/writing-of-disaster/"
   },
   {
     "venue": "hkt",
@@ -1885,6 +1913,13 @@ window.SCRAPED_EVENTS = [
     "title": "Nauravan kulkurin tarina",
     "start_time": "2027-02-04T18:30:00+02:00",
     "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
+  },
+  {
+    "venue": "takomo",
+    "venue_label": "Teatteri Takomo",
+    "title": "Writing of Disaster",
+    "start_time": "2027-02-04T19:00:00+02:00",
+    "url": "https://teatteritakomo.fi/ohjelmisto/writing-of-disaster/"
   },
   {
     "venue": "hkt",
@@ -2112,6 +2147,13 @@ window.SCRAPED_EVENTS = [
     "start_time": "2027-02-07T00:00:00+02:00",
     "end_time": "2027-02-07T23:59:00+02:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/4AB019D06CBC0C267984FFEB1AA3F386/siim-maaten-maunon-oma-aapinen-aabitsa-kukk-abc-book"
+  },
+  {
+    "venue": "takomo",
+    "venue_label": "Teatteri Takomo",
+    "title": "Writing of Disaster",
+    "start_time": "2027-02-07T19:00:00+02:00",
+    "url": "https://teatteritakomo.fi/ohjelmisto/writing-of-disaster/"
   },
   {
     "venue": "caisa",
@@ -4671,6 +4713,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/livets-summa-23-3/"
   },
   {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Zodiak Laboratory:Saraste, Auvinen, Moen Rørvik",
+    "start_time": "2027-03-24T15:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/zodiak-laboratory-saraste-auvinen-moen-rorvik"
+  },
+  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Diptyk",
@@ -4706,6 +4755,13 @@ window.SCRAPED_EVENTS = [
     "start_time": "2027-03-25T00:00:00+02:00",
     "end_time": "2027-04-24T23:59:00+03:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/D24A23278C08443FCEFF63CE9692DA33/rajoilla"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Zodiak Laboratory:Saraste, Auvinen, Moen Rørvik",
+    "start_time": "2027-03-25T13:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/zodiak-laboratory-saraste-auvinen-moen-rorvik"
   },
   {
     "venue": "tekstintalo",
@@ -7015,11 +7071,25 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/32FAE44A7507C0C76A7D797097671A46/taidetta-taaperoille"
   },
   {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Zodiak Laboratory:Corinne Mustonen – Vili Aarre – työryhmä",
+    "start_time": "2027-05-27T14:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/zodiak-laboratory-corinne-mustonen-vili-aarre-tyoryhma"
+  },
+  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "NEST",
     "start_time": "2027-05-27T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/nest/"
+  },
+  {
+    "venue": "zodiak",
+    "venue_label": "Zodiak",
+    "title": "Zodiak Laboratory:Corinne Mustonen – Vili Aarre – työryhmä",
+    "start_time": "2027-05-28T14:00:00+00:00",
+    "url": "https://zodiak.fi/fi/ohjelmisto/zodiak-laboratory-corinne-mustonen-vili-aarre-tyoryhma"
   },
   {
     "venue": "zodiak",
