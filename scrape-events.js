@@ -261,7 +261,7 @@ window.SCRAPED_EVENTS = [
     "title": "Kekäläinen & Company: Hysteria Mundi – Improvisations on Global Politics",
     "start_time": "2026-12-18T00:00:00+02:00",
     "end_time": "2026-12-18T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/26D7337A6DC7C7FC7BCD650F19CC4921/kek-l-inen-company-hysteria-mundi-improvisations-on-global-politics"
+    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/kek-l-inen-company-hysteria-mundi-improvisations-on-global-politics"
   },
   {
     "venue": "takomo",
