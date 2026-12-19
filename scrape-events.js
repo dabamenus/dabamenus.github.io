@@ -261,7 +261,7 @@ window.SCRAPED_EVENTS = [
     "title": "Kekäläinen & Company: Hysteria Mundi – Improvisations on Global Politics",
     "start_time": "2026-12-19T00:00:00+02:00",
     "end_time": "2026-12-19T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/4CB240BFE7649370DEBCB4504F45EEC8/kek-l-inen-company-hysteria-mundi-improvisations-on-global-politics"
+    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/kek-l-inen-company-hysteria-mundi-improvisations-on-global-politics"
   },
   {
     "venue": "stoa",
@@ -312,13 +312,6 @@ window.SCRAPED_EVENTS = [
     "title": "&amp; Julia",
     "start_time": "2026-12-19T13:00:00+02:00",
     "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "espoonteatteri",
-    "venue_label": "& Espoon Teatteri",
-    "title": "Rakastavaisten kuoro",
-    "start_time": "2026-12-19T14:00:00+02:00",
-    "url": "https://espoonteatteri.fi/ohjelmisto/rakastavaisten-kuoro/"
   },
   {
     "venue": "tekstintalo",
