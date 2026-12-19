@@ -249,61 +249,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://viirus.fi/fi/esitykset/heavenly-father/"
   },
   {
-    "venue": "universum",
-    "venue_label": "Universum",
-    "title": "Kettutytön paluu",
-    "start_time": "2026-12-17T19:00:00+02:00",
-    "url": "https://universum.fi/events/kettutyton-paluu-17-12/"
-  },
-  {
-    "venue": "stoa",
-    "venue_label": "Stoa",
-    "title": "Kekäläinen & Company: Hysteria Mundi – Improvisations on Global Politics",
-    "start_time": "2026-12-18T00:00:00+02:00",
-    "end_time": "2026-12-18T23:59:00+02:00",
-    "url": "https://stoa.fi/fi/tapahtumat/tapahtumahaku/event/-1/kek-l-inen-company-hysteria-mundi-improvisations-on-global-politics"
-  },
-  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "PÄHKINÄNSÄRKIJÄN JOULU – juhla, jota et tiennyt kaipaavasi",
     "start_time": "2026-12-18T18:30:00+02:00",
     "url": "https://teatteritakomo.fi/ohjelmisto/962/"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Taru hohtavasta helmestä",
-    "start_time": "2026-12-18T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
-  },
-  {
-    "venue": "kansallisteatteri",
-    "venue_label": "Kansallisteatteri",
-    "title": "Mirdja",
-    "start_time": "2026-12-18T18:30:00+02:00",
-    "url": "https://www.kansallisteatteri.fi/esitys/mirdja"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "Elolliset",
-    "start_time": "2026-12-18T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/elolliset/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "De obehöriga",
-    "start_time": "2026-12-18T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/de-obehoriga/"
-  },
-  {
-    "venue": "hkt",
-    "venue_label": "HKT",
-    "title": "&amp; Julia",
-    "start_time": "2026-12-18T18:30:00+02:00",
-    "url": "https://hkt.fi/esitykset/julia/"
   },
   {
     "venue": "stoa",
@@ -4329,6 +4279,13 @@ window.SCRAPED_EVENTS = [
     "title": "Kirjailijat lavalla",
     "start_time": "2027-03-18T17:30:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/kirjailijat-lavalla"
+  },
+  {
+    "venue": "espoonteatteri",
+    "venue_label": "& Espoon Teatteri",
+    "title": "Esikaupungin enkelit",
+    "start_time": "2027-03-18T18:30:00+02:00",
+    "url": "https://espoonteatteri.fi/ohjelmisto/esikaupungin-enkelit/"
   },
   {
     "venue": "ryhmateatteri",
