@@ -1133,9 +1133,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "?",
+    "title": "Laulustudio Kaj Chydenius",
     "start_time": "2027-01-27T18:30:00+02:00",
-    "url": ""
+    "url": "https://www.kansallisteatteri.fi/esitys/laulustudio-kaj-chydenius-2027"
   },
   {
     "venue": "hkt",
@@ -1917,9 +1917,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "?",
+    "title": "Laulustudio Kaj Chydenius",
     "start_time": "2027-02-09T18:30:00+02:00",
-    "url": ""
+    "url": "https://www.kansallisteatteri.fi/esitys/laulustudio-kaj-chydenius-2027"
   },
   {
     "venue": "hkt",
@@ -3122,10 +3122,10 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "caisa",
     "venue_label": "Caisa",
-    "title": "Dash Che | Patriotic Body: Training | Ensi-ilta",
+    "title": "Dash Che | Patriotic Body: Training",
     "start_time": "2027-03-04T00:00:00+02:00",
     "end_time": "2027-03-04T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/51B7FEB95F17B2B433FB61811F71CCD8/dash-che-patriotic-body-training-ensi-ilta"
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/51B7FEB95F17B2B433FB61811F71CCD8/dash-che-patriotic-body-training"
   },
   {
     "venue": "ryhmateatteri",
@@ -3179,10 +3179,10 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "caisa",
     "venue_label": "Caisa",
-    "title": "Dash Che | Patriotic Body: Training | Ensi-ilta",
+    "title": "Dash Che | Patriotic Body: Training",
     "start_time": "2027-03-05T00:00:00+02:00",
     "end_time": "2027-03-05T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/225B0E964243E5F943E24C86AC037412/dash-che-patriotic-body-training-ensi-ilta"
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/225B0E964243E5F943E24C86AC037412/dash-che-patriotic-body-training"
   },
   {
     "venue": "espoonteatteri",
@@ -3257,10 +3257,10 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "caisa",
     "venue_label": "Caisa",
-    "title": "Dash Che | Patriotic Body: Training | Ensi-ilta",
+    "title": "Dash Che | Patriotic Body: Training",
     "start_time": "2027-03-06T00:00:00+02:00",
     "end_time": "2027-03-06T23:59:00+02:00",
-    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/09F8E1FAFA3DD1297FDCA6E0007B8AEB/dash-che-patriotic-body-training-ensi-ilta"
+    "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/09F8E1FAFA3DD1297FDCA6E0007B8AEB/dash-che-patriotic-body-training"
   },
   {
     "venue": "kansallisteatteri",
@@ -3456,9 +3456,9 @@ window.SCRAPED_EVENTS = [
   {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
-    "title": "?",
+    "title": "Laulustudio Kaj Chydenius",
     "start_time": "2027-03-09T18:30:00+02:00",
-    "url": ""
+    "url": "https://www.kansallisteatteri.fi/esitys/laulustudio-kaj-chydenius-2027"
   },
   {
     "venue": "hkt",
