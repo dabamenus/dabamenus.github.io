@@ -1642,20 +1642,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Ofelia Jarl Ortega:Casino",
-    "start_time": "2027-02-05T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/casino"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Courtney May Robertson:HUNTER",
-    "start_time": "2027-02-05T17:30:33+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/hunter"
-  },
-  {
     "venue": "espoonteatteri",
     "venue_label": "& Espoon Teatteri",
     "title": "Medusan huone",
@@ -1783,25 +1769,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Courtney May Robertson:HUNTER",
-    "start_time": "2027-02-06T15:30:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/hunter"
-  },
-  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "Fretti Mercury etsii onnea",
     "start_time": "2027-02-06T17:00:00+02:00",
     "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Ofelia Jarl Ortega:Casino",
-    "start_time": "2027-02-06T18:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/casino"
   },
   {
     "venue": "kansallisteatteri",
@@ -2090,13 +2062,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Chara Kotsali:IT’S THE END OF THE AMUSEMENT PHASE",
-    "start_time": "2027-02-12T17:30:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/its-end-amusement-phase"
-  },
-  {
     "venue": "espoonteatteri",
     "venue_label": "& Espoon Teatteri",
     "title": "Doppelgänger / Doppelganger",
@@ -2228,13 +2193,6 @@ window.SCRAPED_EVENTS = [
     "title": "Fretti Mercury etsii onnea",
     "start_time": "2027-02-13T17:00:00+02:00",
     "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Chara Kotsali:IT’S THE END OF THE AMUSEMENT PHASE",
-    "start_time": "2027-02-13T18:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/its-end-amusement-phase"
   },
   {
     "venue": "kansallisteatteri",
@@ -4334,6 +4292,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/C11BA01D7CF9B17EF4863FCC95F42672/taidetta-taaperoille"
   },
   {
+    "venue": "espoonteatteri",
+    "venue_label": "& Espoon Teatteri",
+    "title": "Esikaupungin enkelit",
+    "start_time": "2027-03-23T18:30:00+02:00",
+    "url": "https://espoonteatteri.fi/ohjelmisto/esikaupungin-enkelit/"
+  },
+  {
     "venue": "takomo",
     "venue_label": "Teatteri Takomo",
     "title": "Puhutaan Richardista",
@@ -6053,13 +6018,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Teo Ala-Ruona,työryhmä:Damnat",
-    "start_time": "2027-05-05T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/damnat"
-  },
-  {
     "venue": "kiasma",
     "venue_label": "Kiasma",
     "title": "Emmi Venna: Remain in light",
@@ -6102,13 +6060,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/laulujoutsen-6-5/"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Teo Ala-Ruona,työryhmä:Damnat",
-    "start_time": "2027-05-07T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/damnat"
-  },
-  {
     "venue": "kiasma",
     "venue_label": "Kiasma",
     "title": "Emmi Venna: Remain in light",
@@ -6142,13 +6093,6 @@ window.SCRAPED_EVENTS = [
     "title": "Humorlandskampen",
     "start_time": "2027-05-07T19:00:00+03:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/humorlandskampen/"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Teo Ala-Ruona,työryhmä:Damnat",
-    "start_time": "2027-05-08T12:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/damnat"
   },
   {
     "venue": "kansallisteatteri",
@@ -6236,26 +6180,12 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/660A1DF22F9E227E411DF0F22C147E68/tanssi-ja-leikki"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Teo Ala-Ruona,työryhmä:Damnat",
-    "start_time": "2027-05-10T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/damnat"
-  },
-  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Taidetta taaperoille",
     "start_time": "2027-05-11T00:00:00+03:00",
     "end_time": "2027-05-11T23:59:00+03:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/4F4FE6E31CBE6E40F76EC78898C5E71B/taidetta-taaperoille"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Teo Ala-Ruona,työryhmä:Damnat",
-    "start_time": "2027-05-11T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/damnat"
   },
   {
     "venue": "kansallisteatteri",
@@ -6277,13 +6207,6 @@ window.SCRAPED_EVENTS = [
     "title": "Itku ja kusi – The madwoman in the attic",
     "start_time": "2027-05-11T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/itku-ja-kusi-madwoman-attic"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Teo Ala-Ruona,työryhmä:Damnat",
-    "start_time": "2027-05-12T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/damnat"
   },
   {
     "venue": "takomo",
@@ -6362,13 +6285,6 @@ window.SCRAPED_EVENTS = [
     "title": "Balladeja ja hävyttömyyksiä",
     "start_time": "2027-05-13T19:00:00+03:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/balladeja-ja-havyttomyyksia/"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Teo Ala-Ruona,työryhmä:Damnat",
-    "start_time": "2027-05-14T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/damnat"
   },
   {
     "venue": "kansallisteatteri",
