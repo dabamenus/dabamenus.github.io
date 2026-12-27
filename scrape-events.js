@@ -1642,13 +1642,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Ofelia Jarl Ortega:Casino",
-    "start_time": "2027-02-05T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/casino"
-  },
-  {
     "venue": "espoonteatteri",
     "venue_label": "& Espoon Teatteri",
     "title": "Medusan huone",
@@ -1783,13 +1776,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Ofelia Jarl Ortega:Casino",
-    "start_time": "2027-02-06T18:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/casino"
-  },
-  {
     "venue": "kansallisteatteri",
     "venue_label": "Kansallisteatteri",
     "title": "Jukka Lindström ‒ Vallaton tasavalta",
@@ -1878,20 +1864,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/E9C4D5F0367DF367DD679817C6EF72C7/shinjuku-boys"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Jana Jacuka:HA",
-    "start_time": "2027-02-09T16:00:19+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/ha"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Luke George:Fell",
-    "start_time": "2027-02-09T17:30:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/fell"
-  },
-  {
     "venue": "ryhmateatteri",
     "venue_label": "Ryhmäteatteri",
     "title": "alfabet",
@@ -1946,20 +1918,6 @@ window.SCRAPED_EVENTS = [
     "title": "Taru hohtavasta helmestä",
     "start_time": "2027-02-10T12:00:00+02:00",
     "url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Jana Jacuka:HA",
-    "start_time": "2027-02-10T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/ha"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Luke George:Fell",
-    "start_time": "2027-02-10T18:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/fell"
   },
   {
     "venue": "ryhmateatteri",
@@ -2104,20 +2062,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.ryhmateatteri.fi/ohjelma/alfabet/"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Carolina Mendonça:Zones of Resplendence",
-    "start_time": "2027-02-12T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/zones-resplendence"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Chara Kotsali:IT’S THE END OF THE AMUSEMENT PHASE",
-    "start_time": "2027-02-12T17:30:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/its-end-amusement-phase"
-  },
-  {
     "venue": "espoonteatteri",
     "venue_label": "& Espoon Teatteri",
     "title": "Doppelgänger / Doppelganger",
@@ -2244,25 +2188,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://espoonteatteri.fi/ohjelmisto/doppelganger/"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Carolina Mendonça:Zones of Resplendence",
-    "start_time": "2027-02-13T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/zones-resplendence"
-  },
-  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "Fretti Mercury etsii onnea",
     "start_time": "2027-02-13T17:00:00+02:00",
     "url": "https://hkt.fi/esitykset/fretti-mercury-etsii-onnea/"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Chara Kotsali:IT’S THE END OF THE AMUSEMENT PHASE",
-    "start_time": "2027-02-13T18:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/its-end-amusement-phase"
   },
   {
     "venue": "kansallisteatteri",
@@ -6095,13 +6025,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/rosa-bjork/"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Teo Ala-Ruona,työryhmä:Damnat",
-    "start_time": "2027-05-05T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/damnat"
-  },
-  {
     "venue": "kiasma",
     "venue_label": "Kiasma",
     "title": "Emmi Venna: Remain in light",
@@ -6144,13 +6067,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://universum.fi/events/laulujoutsen-6-5/"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Teo Ala-Ruona,työryhmä:Damnat",
-    "start_time": "2027-05-07T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/damnat"
-  },
-  {
     "venue": "kiasma",
     "venue_label": "Kiasma",
     "title": "Emmi Venna: Remain in light",
@@ -6184,13 +6100,6 @@ window.SCRAPED_EVENTS = [
     "title": "Humorlandskampen",
     "start_time": "2027-05-07T19:00:00+03:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/humorlandskampen/"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Teo Ala-Ruona,työryhmä:Damnat",
-    "start_time": "2027-05-08T12:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/damnat"
   },
   {
     "venue": "kansallisteatteri",
@@ -6278,26 +6187,12 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/660A1DF22F9E227E411DF0F22C147E68/tanssi-ja-leikki"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Teo Ala-Ruona,työryhmä:Damnat",
-    "start_time": "2027-05-10T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/damnat"
-  },
-  {
     "venue": "caisa",
     "venue_label": "Caisa",
     "title": "Taidetta taaperoille",
     "start_time": "2027-05-11T00:00:00+03:00",
     "end_time": "2027-05-11T23:59:00+03:00",
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/4F4FE6E31CBE6E40F76EC78898C5E71B/taidetta-taaperoille"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Teo Ala-Ruona,työryhmä:Damnat",
-    "start_time": "2027-05-11T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/damnat"
   },
   {
     "venue": "kansallisteatteri",
@@ -6319,13 +6214,6 @@ window.SCRAPED_EVENTS = [
     "title": "Itku ja kusi – The madwoman in the attic",
     "start_time": "2027-05-11T18:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/itku-ja-kusi-madwoman-attic"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Teo Ala-Ruona,työryhmä:Damnat",
-    "start_time": "2027-05-12T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/damnat"
   },
   {
     "venue": "takomo",
@@ -6404,13 +6292,6 @@ window.SCRAPED_EVENTS = [
     "title": "Balladeja ja hävyttömyyksiä",
     "start_time": "2027-05-13T19:00:00+03:00",
     "url": "https://svenskateatern.fi/fi/ohjelmisto/balladeja-ja-havyttomyyksia/"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Teo Ala-Ruona,työryhmä:Damnat",
-    "start_time": "2027-05-14T16:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/damnat"
   },
   {
     "venue": "kansallisteatteri",
@@ -6629,25 +6510,11 @@ window.SCRAPED_EVENTS = [
     "url": "https://caisa.fi/fi/tapahtumat/tapahtumahaku/event/32FAE44A7507C0C76A7D797097671A46/taidetta-taaperoille"
   },
   {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Zodiak Laboratory:Corinne Mustonen – Vili Aarre – työryhmä",
-    "start_time": "2027-05-27T14:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/zodiak-laboratory-corinne-mustonen-vili-aarre-tyoryhma"
-  },
-  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "NEST",
     "start_time": "2027-05-27T18:30:00+02:00",
     "url": "https://viirus.fi/fi/esitykset/nest/"
-  },
-  {
-    "venue": "zodiak",
-    "venue_label": "Zodiak",
-    "title": "Zodiak Laboratory:Corinne Mustonen – Vili Aarre – työryhmä",
-    "start_time": "2027-05-28T14:00:00+00:00",
-    "url": "https://zodiak.fi/fi/ohjelmisto/zodiak-laboratory-corinne-mustonen-vili-aarre-tyoryhma"
   },
   {
     "venue": "viirus",
