@@ -240,13 +240,6 @@ window.SCRAPED_EVENTS = [
     "url": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/"
   },
   {
-    "venue": "tekstintalo",
-    "venue_label": "Tekstin Talo",
-    "title": "A Very Nerdy Cabaret",
-    "start_time": "2026-12-29T19:30:00+02:00",
-    "url": "https://www.tekstintalo.fi/tapahtumat/a-very-nerdy-cabaret"
-  },
-  {
     "venue": "hkt",
     "venue_label": "HKT",
     "title": "no-no",
@@ -273,13 +266,6 @@ window.SCRAPED_EVENTS = [
     "title": "&amp; Julia",
     "start_time": "2026-12-30T18:30:00+02:00",
     "url": "https://hkt.fi/esitykset/julia/"
-  },
-  {
-    "venue": "tekstintalo",
-    "venue_label": "Tekstin Talo",
-    "title": "A Very Nerdy Cabaret",
-    "start_time": "2026-12-30T19:30:00+02:00",
-    "url": "https://www.tekstintalo.fi/tapahtumat/a-very-nerdy-cabaret-3012"
   },
   {
     "venue": "espoonteatteri",
@@ -4674,6 +4660,13 @@ window.SCRAPED_EVENTS = [
     "url": "https://www.kansallisteatteri.fi/esitys/seitseman-veljesta"
   },
   {
+    "venue": "tekstintalo",
+    "venue_label": "Tekstin Talo",
+    "title": "Dialoginen vuorovaikutus ihmissuhteissa ja yhteisöissä",
+    "start_time": "2027-04-01T17:30:00+03:00",
+    "url": "https://www.tekstintalo.fi/tapahtumat/dialoginen-vuorovaikutus-ihmissuhteissa-ja-yhteisoissa"
+  },
+  {
     "venue": "viirus",
     "venue_label": "Teater Viirus",
     "title": "Diptyk",
@@ -4749,6 +4742,13 @@ window.SCRAPED_EVENTS = [
     "title": "Jukka Lindström ‒ Vallaton tasavalta",
     "start_time": "2027-04-02T19:30:00+03:00",
     "url": "https://www.kansallisteatteri.fi/esitys/jukka-lindstrom-vallaton-tasavalta"
+  },
+  {
+    "venue": "tekstintalo",
+    "venue_label": "Tekstin Talo",
+    "title": "Naiskirjoittamisen kurssi",
+    "start_time": "2027-04-03T10:00:00+03:00",
+    "url": "https://www.tekstintalo.fi/tapahtumat/naiskirjoittamisen-kurssi"
   },
   {
     "venue": "kansallisteatteri",
